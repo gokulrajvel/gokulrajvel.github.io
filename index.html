@@ -3,2798 +3,329 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
-  <title>Gokulraj V — Java Backend &amp; Full Stack Developer</title>
-  <meta name="description" content="Personal portfolio of Gokulraj V — Java Backend &amp; Full Stack Developer. B.E. CSE graduate trained at Zoho Corporation (ZSGS). Building enterprise backend services with Java, Spring Boot, Redis, Docker, and MySQL."/>
+  <title>Gokulraj V, Java Full Stack and Android Developer</title>
+  <meta name="description" content="Gokulraj V builds Java full-stack applications with Spring Boot and MySQL, and Android apps in Kotlin. Trained at Zoho Corporation (ZSGS). Available immediately."/>
   <meta name="author" content="Gokulraj V"/>
-  <meta name="theme-color" content="#0d1124"/>
-
-  <!-- Open Graph -->
+  <meta name="theme-color" content="#0a1634"/>
   <meta property="og:type" content="website"/>
   <meta property="og:url" content="https://gokulrajvel.github.io/"/>
-  <meta property="og:title" content="Gokulraj V — Java Backend &amp; Full Stack Developer"/>
-  <meta property="og:description" content="Explore interactive 3D skill architecture, enterprise projects, experience, and verified resume of Gokulraj V."/>
-  <meta property="og:image" content="assets/certifications/oracle-java-foundations-card.png"/>
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:url" content="https://gokulrajvel.github.io/"/>
-  <meta name="twitter:title" content="Gokulraj V — Java Backend &amp; Full Stack Developer"/>
-  <meta name="twitter:description" content="Java Backend &amp; Full Stack Developer trained at Zoho Corporation (ZSGS)."/>
-
+  <meta property="og:title" content="Gokulraj V, Java Full Stack and Android Developer"/>
+  <meta property="og:description" content="Gokulraj V builds Java full-stack applications with Spring Boot and MySQL, and Android apps in Kotlin. Trained at Zoho Corporation (ZSGS). Available immediately."/>
+  <meta property="og:image" content="https://gokulrajvel.github.io/assets/images/gokulraj_portrait.png"/>
+  <meta property="og:image:alt" content="Portrait of Gokulraj V"/>
+  <meta name="twitter:card" content="summary"/>
   <link rel="canonical" href="https://gokulrajvel.github.io/"/>
-
-  <!-- Favicon: Clean Monogram -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23121630'/%3E%3Ctext x='50%25' y='68%25' font-family='system-ui,sans-serif' font-size='18' font-weight='700' fill='%23ffb454' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E"/>
-
-  <!-- Fonts: Sora (Headings), IBM Plex Sans (Body), JetBrains Mono (Tech/Code) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
-
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg: #0d1124;
-      --bg-alt: #11152e;
-      --bg-panel: rgba(18, 22, 48, 0.74);
-      --bg-panel-hover: rgba(26, 32, 68, 0.9);
-      --ink: #ece9ff;
-      --mute: #a4a8cc;
-      --faint: #6c729c;
-      --line: rgba(236, 233, 255, 0.14);
-      --line-subtle: rgba(236, 233, 255, 0.08);
-      --line-strong: rgba(236, 233, 255, 0.28);
-      --amber: #ffb454;
-      --teal: #4fd1c5;
-      --purple: #b79cff;
-      --blue: #6fb3ff;
-      --coral: #ff7a90;
-      --mint: #8be28b;
-      --gold: #e6e06a;
-      --font-display: 'Sora', system-ui, -apple-system, sans-serif;
-      --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      --font-mono: 'JetBrains Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      --radius-sm: 6px;
-      --radius-md: 10px;
-      --radius-lg: 14px;
-      --radius-full: 999px;
-      --ease: cubic-bezier(0.16, 1, 0.3, 1);
-      color-scheme: dark;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: 16px;
-      background-color: var(--bg);
-      color: var(--ink);
-    }
-
-    body {
-      font-family: var(--font-body);
-      background-color: var(--bg);
-      color: var(--ink);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      overflow-x: hidden;
-      min-height: 100vh;
-      position: relative;
-    }
-
-    /* ── SCROLL PROGRESS BAR ── */
-    #scroll-progress {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--amber), var(--teal), var(--purple));
-      width: 0%;
-      z-index: 200;
-      transition: width 0.08s linear;
-    }
-
-    /* ── TYPOGRAPHY UTILITIES ── */
-    h1, h2, h3, h4 {
-      font-family: var(--font-display);
-      font-weight: 700;
-      color: var(--ink);
-      line-height: 1.2;
-    }
-
-    /* ── NAVIGATION ── */
-    header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 72px;
-      background: rgba(13, 17, 36, 0.88);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid var(--line-subtle);
-      z-index: 100;
-      display: flex;
-      align-items: center;
-      transition: background 0.25s ease, border-color 0.25s ease;
-    }
-    header.scrolled {
-      background: rgba(13, 17, 36, 0.96);
-      border-bottom-color: var(--line);
-    }
-    .nav-container {
-      width: 100%;
-      max-width: 100%;
-      padding: 0 clamp(1.5rem, 3.5vw, 4rem);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .brand {
-      font-family: var(--font-display);
-      font-size: 1.25rem;
-      font-weight: 800;
-      color: var(--ink);
-      text-decoration: none;
-      letter-spacing: -0.02em;
-      display: inline-flex;
-      align-items: center;
-      gap: 2px;
-    }
-    .brand span {
-      color: var(--amber);
-    }
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 2rem;
-      list-style: none;
-    }
-    .nav-links a {
-      color: var(--mute);
-      text-decoration: none;
-      font-size: 0.88rem;
-      font-weight: 500;
-      transition: color 0.15s ease;
-      position: relative;
-    }
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--ink);
-    }
-    .nav-links a.active::after {
-      content: '';
-      position: absolute;
-      bottom: -6px;
-      left: 0;
-      right: 0;
-      height: 2px;
-      background: var(--amber);
-      border-radius: 2px;
-    }
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-    }
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      padding: 0.45rem 1rem;
-      border-radius: var(--radius-sm);
-      background: rgba(255, 180, 84, 0.12);
-      border: 1px solid rgba(255, 180, 84, 0.35);
-      color: var(--amber);
-      font-size: 0.82rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s ease;
-    }
-    .nav-cta:hover {
-      background: var(--amber);
-      color: #0d1124;
-    }
-    .nav-toggle {
-      display: none;
-      flex-direction: column;
-      justify-content: center;
-      gap: 5px;
-      width: 38px;
-      height: 38px;
-      background: transparent;
-      border: none;
-      cursor: pointer;
-      padding: 0;
-      z-index: 110;
-    }
-    .nav-toggle .bar {
-      width: 22px;
-      height: 2px;
-      background-color: var(--ink);
-      border-radius: 2px;
-      transition: transform 0.25s ease, opacity 0.25s ease;
-    }
-
-    /* ── SECTIONS BASE ── */
-    section {
-      padding: 0;
-      width: 100%;
-      position: relative;
-      border-bottom: 1px solid var(--line-subtle);
-    }
-    .section-inner {
-      width: 100%;
-      max-width: 100%;
-      padding: 5.5rem clamp(1.5rem, 3.5vw, 4rem);
-    }
-    /* Alternating section backgrounds — full width edge-to-edge bleed */
-    #home     { background: #0d1124; }
-    #about    { background: #10142b; }
-    #skills   { background: #0b0e1f; }
-    #projects { background: #10142b; }
-    #experience { background: #0b0e1f; }
-    #certifications { background: #10142b; }
-    #resume   { background: #0b0e1f; }
-    #contact  { background: #10142b; }
-    .section-header {
-      margin-bottom: 3.2rem;
-    }
-    .section-eyebrow {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: var(--amber);
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      margin-bottom: 0.6rem;
-      display: flex;
-      align-items: center;
-      gap: 0.6rem;
-    }
-    .section-eyebrow::before {
-      content: '//';
-      color: var(--teal);
-    }
-    .section-title {
-      font-size: clamp(1.9rem, 3.4vw, 2.7rem);
-      letter-spacing: -0.025em;
-      color: var(--ink);
-    }
-    .section-desc {
-      color: var(--mute);
-      font-size: 1.05rem;
-      margin-top: 0.75rem;
-      max-width: 880px;
-      line-height: 1.7;
-    }
-
-    /* ── BUTTONS ── */
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.55rem;
-      padding: 0.78rem 1.6rem;
-      border-radius: var(--radius-sm);
-      font-family: var(--font-body);
-      font-size: 0.92rem;
-      font-weight: 600;
-      text-decoration: none;
-      transition: all 0.2s var(--ease);
-      cursor: pointer;
-      border: 1px solid transparent;
-      line-height: 1;
-    }
-    .btn-primary {
-      background: var(--amber);
-      color: #0d1124;
-      font-weight: 700;
-      box-shadow: 0 4px 20px rgba(255, 180, 84, 0.25);
-    }
-    .btn-primary:hover {
-      background: #ffbe6b;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 24px rgba(255, 180, 84, 0.38);
-    }
-    .btn-secondary {
-      background: rgba(236, 233, 255, 0.05);
-      color: var(--ink);
-      border-color: var(--line);
-      backdrop-filter: blur(8px);
-    }
-    .btn-secondary:hover {
-      background: rgba(236, 233, 255, 0.12);
-      border-color: var(--line-strong);
-      transform: translateY(-2px);
-    }
-    .btn-outline {
-      background: transparent;
-      color: var(--mute);
-      border-color: var(--line);
-      font-size: 0.84rem;
-      padding: 0.55rem 1.1rem;
-    }
-    .btn-outline:hover {
-      color: var(--ink);
-      border-color: var(--teal);
-      background: rgba(79, 209, 197, 0.06);
-    }
-
-    /* ── HERO SECTION (CLEAN, FOCUSED, CLUTTER-FREE) ── */
-    #home {
-      min-height: calc(100vh - 72px);
-      padding: 0;
-      width: 100%;
-      display: flex;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-      background: radial-gradient(circle at 85% 25%, rgba(79, 209, 197, 0.1) 0%, transparent 60%),
-                  radial-gradient(circle at 15% 80%, rgba(255, 180, 84, 0.08) 0%, transparent 50%),
-                  #0d1124;
-    }
-    #home::before {
-      content: '';
-      position: absolute;
-      top: 15%;
-      right: 5%;
-      width: 480px;
-      height: 480px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(79, 209, 197, 0.09) 0%, rgba(255, 180, 84, 0.04) 40%, transparent 70%);
-      pointer-events: none;
-      z-index: 0;
-    }
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: clamp(2.5rem, 5vw, 5rem);
-      align-items: center;
-      width: 100%;
-      position: relative;
-      z-index: 1;
-    }
-    .hero-greeting {
-      font-family: var(--font-mono);
-      font-size: 0.95rem;
-      color: var(--teal);
-      font-weight: 500;
-      margin-bottom: 0.5rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .hero-name {
-      font-size: clamp(2.8rem, 5.2vw, 4.4rem);
-      letter-spacing: -0.035em;
-      color: var(--ink);
-      line-height: 1.08;
-      margin-bottom: 0.9rem;
-      background: linear-gradient(135deg, #ffffff 40%, #e6e3ff 70%, #ffbe6b 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-    .role-wrapper {
-      min-height: 2.2rem;
-      display: flex;
-      align-items: center;
-      margin-bottom: 1.4rem;
-    }
-    .hero-role {
-      font-family: var(--font-display);
-      font-size: clamp(1.15rem, 2vw, 1.35rem);
-      font-weight: 600;
-      color: var(--amber);
-      letter-spacing: -0.01em;
-      transition: opacity 0.35s ease, transform 0.35s ease;
-      display: inline-block;
-    }
-    .hero-role.fade-out {
-      opacity: 0;
-      transform: translateY(6px);
-    }
-    .hero-bio {
-      font-size: 1.05rem;
-      color: var(--mute);
-      line-height: 1.8;
-      margin-bottom: 2.2rem;
-      max-width: 550px;
-    }
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      gap: 1.1rem;
-      margin-bottom: 2.4rem;
-      flex-wrap: wrap;
-    }
-    .hero-social {
-      display: flex;
-      align-items: center;
-      gap: 1.2rem;
-      font-size: 0.88rem;
-      flex-wrap: wrap;
-    }
-    .social-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      color: var(--mute);
-      text-decoration: none;
-      transition: color 0.15s ease;
-    }
-    .social-link:hover {
-      color: var(--amber);
-    }
-    .social-sep {
-      color: var(--line);
-    }
-
-    /* Hero Portrait (Executive Navy Suit Blazer) */
-    .hero-photo-wrap {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      position: relative;
-    }
-    .tilt-card {
-      width: clamp(310px, 24vw, 380px);
-      height: clamp(380px, 30vw, 460px);
-      border-radius: var(--radius-lg);
-      background: var(--bg-panel);
-      border: 1px solid var(--line);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45), 0 0 50px rgba(79, 209, 197, 0.08);
-      position: relative;
-      overflow: hidden;
-      transform-style: preserve-3d;
-      transition: transform 0.15s ease-out, box-shadow 0.25s ease;
-    }
-    .tilt-card:hover {
-      border-color: var(--line-strong);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 60px rgba(255, 180, 84, 0.14);
-    }
-    .hero-photo {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-    }
-    .photo-caption {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      padding: 0.85rem 1.1rem;
-      background: linear-gradient(180deg, transparent 0%, rgba(13, 17, 36, 0.95) 80%);
-      font-size: 0.76rem;
-      font-family: var(--font-mono);
-      color: var(--mute);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .status-dot {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      color: var(--mint);
-    }
-    .status-dot::before {
-      content: '';
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--mint);
-      box-shadow: 0 0 8px var(--mint);
-    }
-
-    /* ── PANELS COMMON ── */
-    .panel {
-      background: var(--bg-panel);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-md);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      transition: all 0.22s var(--ease);
-    }
-    .panel:hover {
-      background: var(--bg-panel-hover);
-      border-color: var(--line-strong);
-      transform: translateY(-3px);
-    }
-
-    /* ── ABOUT SECTION ── */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: clamp(2.5rem, 5vw, 6rem);
-      align-items: center;
-    }
-    .about-text p {
-      font-size: 1.05rem;
-      color: var(--mute);
-      line-height: 1.85;
-      margin-bottom: 1.4rem;
-      max-width: 900px;
-    }
-    .about-text strong {
-      color: var(--ink);
-      font-weight: 600;
-    }
-    .about-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.65rem;
-      margin-top: 2rem;
-    }
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      padding: 0.42rem 1rem;
-      border-radius: var(--radius-full);
-      background: rgba(236, 233, 255, 0.05);
-      border: 1px solid var(--line-subtle);
-      font-size: 0.8rem;
-      color: var(--mute);
-      font-weight: 500;
-    }
-    .about-metrics {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.3rem;
-    }
-    .metric-card {
-      padding: 1.6rem 1.8rem;
-      border-left: 3px solid var(--amber);
-    }
-    .metric-val {
-      font-family: var(--font-display);
-      font-size: 2.1rem;
-      font-weight: 800;
-      color: var(--ink);
-      line-height: 1;
-      margin-bottom: 0.35rem;
-    }
-    .metric-val.teal { color: var(--teal); }
-    .metric-val.purple { color: var(--purple); }
-    .metric-val.gold { color: var(--gold); }
-    .metric-label {
-      font-size: 0.78rem;
-      font-family: var(--font-mono);
-      color: var(--mute);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    /* ── DEDICATED 3D SKILL & ARCHITECTURE GRAPH FRAME ── */
-    .graph-frame {
-      width: 100%;
-      height: 480px;
-      position: relative;
-      border-radius: var(--radius-lg);
-      background: #090c1c;
-      border: 1px solid var(--line);
-      overflow: hidden;
-      margin-bottom: 2.5rem;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
-    }
-    #gl {
-      width: 100%;
-      height: 100%;
-      display: block;
-      cursor: grab;
-    }
-    #gl:active {
-      cursor: grabbing;
-    }
-    .graph-toolbar {
-      position: absolute;
-      top: 14px;
-      left: 18px;
-      right: 18px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      pointer-events: none;
-      z-index: 10;
-    }
-    .graph-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: rgba(18, 22, 48, 0.85);
-      border: 1px solid var(--line);
-      padding: 0.35rem 0.85rem;
-      border-radius: var(--radius-full);
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--ink);
-      backdrop-filter: blur(10px);
-    }
-    .graph-badge .pulse {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--teal);
-      box-shadow: 0 0 8px var(--teal);
-    }
-    .graph-controls {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      pointer-events: auto;
-    }
-    .graph-ctrl-btn {
-      background: rgba(18, 22, 48, 0.85);
-      border: 1px solid var(--line);
-      color: var(--mute);
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      padding: 0.35rem 0.75rem;
-      border-radius: var(--radius-full);
-      cursor: pointer;
-      backdrop-filter: blur(10px);
-      transition: all 0.15s ease;
-    }
-    .graph-ctrl-btn:hover {
-      color: var(--ink);
-      border-color: var(--amber);
-      background: rgba(26, 32, 68, 0.95);
-    }
-    .graph-hud-bar {
-      position: absolute;
-      bottom: 12px;
-      left: 18px;
-      right: 18px;
-      background: rgba(18, 22, 48, 0.9);
-      border: 1px solid var(--line);
-      padding: 0.55rem 1.1rem;
-      border-radius: var(--radius-full);
-      font-size: 0.8rem;
-      color: var(--mute);
-      backdrop-filter: blur(12px);
-      z-index: 10;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      text-align: center;
-      pointer-events: none;
-      transition: border-color 0.25s ease;
-    }
-    .graph-hud-bar b {
-      color: var(--amber);
-      font-weight: 600;
-    }
-    .graph-hud-bar.active {
-      border-color: var(--amber);
-    }
-
-    /* ── SKILLS SECTION ── */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 1.35rem;
-    }
-    .skill-card {
-      padding: 1.5rem;
-      cursor: pointer;
-      position: relative;
-    }
-    .skill-card-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 0.9rem;
-    }
-    .skill-group-name {
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--ink);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .skill-indicator {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-    }
-    .skill-badge-count {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--faint);
-    }
-    .skill-items {
-      font-size: 0.9rem;
-      color: var(--mute);
-      line-height: 1.7;
-    }
-    .skill-card:hover {
-      border-color: var(--amber);
-    }
-    .skill-card:hover .skill-group-name {
-      color: var(--amber);
-    }
-
-    /* ── PROJECTS SECTION ── */
-    .project-filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      margin-bottom: 2.5rem;
-    }
-    .filter-btn {
-      padding: 0.45rem 1.1rem;
-      border-radius: var(--radius-full);
-      background: rgba(236, 233, 255, 0.04);
-      border: 1px solid var(--line-subtle);
-      color: var(--mute);
-      font-family: var(--font-body);
-      font-size: 0.84rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-    .filter-btn:hover {
-      background: rgba(236, 233, 255, 0.1);
-      color: var(--ink);
-    }
-    .filter-btn.active {
-      background: var(--amber);
-      color: #0d1124;
-      border-color: var(--amber);
-      font-weight: 700;
-    }
-
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
-      gap: 1.8rem;
-    }
-    .project-card {
-      padding: 2rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      position: relative;
-    }
-    .project-card.featured {
-      border-color: rgba(255, 180, 84, 0.35);
-    }
-    .project-header {
-      margin-bottom: 1rem;
-    }
-    .project-tag {
-      display: inline-block;
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 0.22rem 0.65rem;
-      border-radius: var(--radius-full);
-      background: rgba(79, 209, 197, 0.12);
-      color: var(--teal);
-      border: 1px solid rgba(79, 209, 197, 0.3);
-      margin-bottom: 0.8rem;
-    }
-    .project-tag.freelance {
-      background: rgba(255, 180, 84, 0.12);
-      color: var(--amber);
-      border-color: rgba(255, 180, 84, 0.3);
-    }
-    .project-title {
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 0.65rem;
-      line-height: 1.3;
-    }
-    .project-desc {
-      font-size: 0.92rem;
-      color: var(--mute);
-      line-height: 1.7;
-      margin-bottom: 1.4rem;
-    }
-    .project-stack {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-      margin-bottom: 1.6rem;
-    }
-    .stack-chip {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      padding: 0.2rem 0.55rem;
-      border-radius: var(--radius-sm);
-      background: rgba(236, 233, 255, 0.05);
-      border: 1px solid var(--line-subtle);
-      color: var(--mute);
-    }
-    .project-links {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      padding-top: 1.1rem;
-      border-top: 1px solid var(--line-subtle);
-    }
-    .p-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      font-size: 0.82rem;
-      font-weight: 600;
-      text-decoration: none;
-      color: var(--ink);
-      padding: 0.4rem 0.8rem;
-      border-radius: var(--radius-sm);
-      background: rgba(236, 233, 255, 0.06);
-      border: 1px solid var(--line);
-      transition: all 0.18s ease;
-      cursor: pointer;
-    }
-    .p-link:hover {
-      background: rgba(236, 233, 255, 0.14);
-      border-color: var(--amber);
-      color: var(--amber);
-    }
-    .p-link.primary {
-      background: var(--amber);
-      color: #0d1124;
-      border-color: var(--amber);
-    }
-    .p-link.primary:hover {
-      background: #ffbe6b;
-      color: #0d1124;
-    }
-
-    /* ── EXPERIENCE & EDUCATION ── */
-    .timeline {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
-      gap: 1.8rem;
-      position: relative;
-    }
-    .timeline-item {
-      padding: 1.8rem 2.2rem;
-      position: relative;
-    }
-    .timeline-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      margin-bottom: 0.5rem;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-    .timeline-role {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--ink);
-    }
-    .timeline-period {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--amber);
-    }
-    .timeline-org {
-      font-size: 0.95rem;
-      color: var(--teal);
-      margin-bottom: 0.9rem;
-      font-weight: 500;
-    }
-    .timeline-desc {
-      font-size: 0.94rem;
-      color: var(--mute);
-      line-height: 1.75;
-    }
-
-    /* ── CERTIFICATIONS ── */
-    .cert-card {
-      padding: 2.2rem;
-      display: grid;
-      grid-template-columns: auto 1fr auto;
-      gap: 2rem;
-      align-items: center;
-      border-left: 4px solid var(--teal);
-    }
-    .cert-icon {
-      width: 54px;
-      height: 54px;
-      border-radius: var(--radius-md);
-      background: rgba(79, 209, 197, 0.12);
-      border: 1px solid rgba(79, 209, 197, 0.3);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--teal);
-    }
-    .cert-title {
-      font-size: 1.2rem;
-      font-weight: 700;
-      color: var(--ink);
-      margin-bottom: 0.3rem;
-    }
-    .cert-meta {
-      font-size: 0.88rem;
-      color: var(--mute);
-    }
-
-    /* ── RESUME SECTION ── */
-    .resume-box {
-      padding: 2.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 2rem;
-      background: linear-gradient(135deg, rgba(18, 22, 48, 0.85) 0%, rgba(26, 32, 68, 0.6) 100%);
-      border: 1px solid var(--line);
-    }
-    .resume-info h3 {
-      font-size: 1.4rem;
-      margin-bottom: 0.4rem;
-    }
-    .resume-info p {
-      color: var(--mute);
-      max-width: 580px;
-      font-size: 0.95rem;
-    }
-
-    /* ── CONTACT SECTION ── */
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 3.5rem;
-      align-items: start;
-    }
-    .contact-copy p {
-      color: var(--mute);
-      font-size: 1.05rem;
-      line-height: 1.8;
-      margin-bottom: 2rem;
-    }
-    .email-display-card {
-      padding: 1.4rem 1.8rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 2rem;
-      background: rgba(236, 233, 255, 0.04);
-      border: 1px solid var(--line);
-    }
-    .email-text {
-      font-family: var(--font-mono);
-      font-size: 1rem;
-      color: var(--amber);
-      font-weight: 600;
-    }
-    .contact-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-    .inquiry-panel {
-      padding: 2rem;
-    }
-    .inquiry-panel h3 {
-      font-size: 1.2rem;
-      margin-bottom: 1.2rem;
-    }
-    .form-group {
-      margin-bottom: 1.2rem;
-    }
-    .form-group label {
-      display: block;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--mute);
-      margin-bottom: 0.4rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-    .form-control {
-      width: 100%;
-      padding: 0.75rem 1rem;
-      background: rgba(13, 17, 36, 0.65);
-      border: 1px solid var(--line);
-      border-radius: var(--radius-sm);
-      color: var(--ink);
-      font-family: var(--font-body);
-      font-size: 0.92rem;
-      outline: none;
-      transition: border-color 0.15s ease;
-    }
-    .form-control:focus {
-      border-color: var(--amber);
-    }
-    select.form-control {
-      cursor: pointer;
-    }
-    textarea.form-control {
-      resize: vertical;
-      min-height: 90px;
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      border-top: 1px solid var(--line-subtle);
-      background: #080b18;
-      width: 100%;
-    }
-    .footer-inner {
-      width: 100%;
-      max-width: 100%;
-      padding: 2.5rem clamp(1.5rem, 3.5vw, 4rem);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.85rem;
-      color: var(--faint);
-    }
-
-    /* ── MODALS ── */
-    .modal-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(7, 9, 20, 0.85);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      z-index: 300;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 1.5rem;
-      opacity: 0;
-      transition: opacity 0.25s ease;
-    }
-    .modal-overlay.open {
-      display: flex;
-      opacity: 1;
-    }
-    .modal-card {
-      background: #111633;
-      border: 1px solid var(--line);
-      border-radius: var(--radius-lg);
-      max-width: 600px;
-      width: 100%;
-      padding: 2rem;
-      position: relative;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
-      max-height: 90vh;
-      overflow-y: auto;
-    }
-    .modal-close {
-      position: absolute;
-      top: 1.2rem;
-      right: 1.2rem;
-      background: transparent;
-      border: none;
-      color: var(--mute);
-      font-size: 1.5rem;
-      cursor: pointer;
-      line-height: 1;
-      padding: 0.3rem;
-      transition: color 0.15s ease;
-    }
-    .modal-close:hover {
-      color: var(--ink);
-    }
-    .cred-grid {
-      display: grid;
-      gap: 1rem;
-      margin-top: 1.2rem;
-    }
-    .cred-row {
-      background: rgba(236, 233, 255, 0.04);
-      border: 1px solid var(--line-subtle);
-      border-radius: var(--radius-sm);
-      padding: 0.9rem 1.1rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-    }
-    .cred-role {
-      font-weight: 700;
-      color: var(--teal);
-      font-size: 0.85rem;
-    }
-    .cred-detail {
-      font-family: var(--font-mono);
-      font-size: 0.82rem;
-      color: var(--ink);
-    }
-
-    /* Workshop Gallery modal */
-    .workshop-gallery-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-      margin-top: 1.2rem;
-    }
-    .workshop-img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      border-radius: var(--radius-sm);
-      border: 1px solid var(--line);
-    }
-
-    /* ── TOAST ── */
-    #toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
-      transform: translateX(-50%) translateY(20px);
-      background: var(--amber);
-      color: #0d1124;
-      font-weight: 700;
-      font-size: 0.85rem;
-      padding: 0.6rem 1.4rem;
-      border-radius: var(--radius-full);
-      box-shadow: 0 8px 24px rgba(255, 180, 84, 0.4);
-      z-index: 400;
-      opacity: 0;
-      pointer-events: none;
-      transition: all 0.25s var(--ease);
-    }
-    #toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    /* ── RESPONSIVE MEDIA QUERIES ── */
-    @media (max-width: 992px) {
-      .hero-grid { grid-template-columns: 1fr; gap: 3rem; }
-      .hero-photo-wrap { order: 2; justify-content: flex-start; }
-      .tilt-card { width: 280px; height: 350px; }
-      .about-grid { grid-template-columns: 1fr; }
-      .contact-grid { grid-template-columns: 1fr; }
-      .graph-frame { height: 400px; }
-    }
-
-    @media (max-width: 768px) {
-      .nav-toggle { display: flex; }
-      .nav-links {
-        position: fixed;
-        top: 0;
-        right: -100%;
-        width: 100%;
-        height: 100vh;
-        background: rgba(13, 17, 36, 0.98);
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 1.8rem;
-        transition: right 0.35s ease;
-        z-index: 105;
-      }
-      .nav-links.open { right: 0; }
-      .nav-links a { font-size: 1.2rem; }
-      .projects-grid { grid-template-columns: 1fr; }
-      .cert-card { grid-template-columns: 1fr; }
-      .workshop-gallery-grid { grid-template-columns: 1fr; }
-      .hero-actions { flex-direction: column; width: 100%; }
-      .hero-actions .btn { width: 100%; }
-      .hero-social { gap: 0.65rem 1rem; }
-      footer .footer-inner { flex-direction: column; gap: 0.8rem; text-align: center; }
-      .graph-frame { height: 360px; }
-    }
-
-    /* ── SCROLL-REVEAL ANIMATIONS ── */
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(28px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to   { opacity: 1; }
-    }
-    @keyframes slideInLeft {
-      from { opacity: 0; transform: translateX(-30px); }
-      to   { opacity: 1; transform: translateX(0); }
-    }
-    @keyframes slideInRight {
-      from { opacity: 0; transform: translateX(30px); }
-      to   { opacity: 1; transform: translateX(0); }
-    }
-    @keyframes scaleIn {
-      from { opacity: 0; transform: scale(0.92); }
-      to   { opacity: 1; transform: scale(1); }
-    }
-    @keyframes countUp {
-      from { opacity: 0; transform: translateY(10px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    /* Hero entrance */
-    .hero-greeting { animation: fadeUp 0.55s var(--ease) 0.1s both; }
-    .hero-name     { animation: fadeUp 0.65s var(--ease) 0.22s both; }
-    .role-wrapper  { animation: fadeUp 0.6s var(--ease) 0.38s both; }
-    .hero-bio      { animation: fadeUp 0.6s var(--ease) 0.52s both; }
-    .hero-actions  { animation: fadeUp 0.6s var(--ease) 0.66s both; }
-    .hero-social   { animation: fadeUp 0.6s var(--ease) 0.8s both; }
-    .tilt-card     { animation: slideInRight 0.7s var(--ease) 0.35s both; }
-
-    /* Scroll reveal base */
-    .reveal {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    .reveal-left {
-      opacity: 0;
-      transform: translateX(-30px);
-      transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
-    }
-    .reveal-left.visible {
-      opacity: 1;
-      transform: translateX(0);
-    }
-    .reveal-right {
-      opacity: 0;
-      transform: translateX(30px);
-      transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
-    }
-    .reveal-right.visible {
-      opacity: 1;
-      transform: translateX(0);
-    }
-    .reveal-scale {
-      opacity: 0;
-      transform: scale(0.94);
-      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
-    }
-    .reveal-scale.visible {
-      opacity: 1;
-      transform: scale(1);
-    }
-    /* Stagger delays */
-    .stagger-1 { transition-delay: 0.05s; }
-    .stagger-2 { transition-delay: 0.12s; }
-    .stagger-3 { transition-delay: 0.19s; }
-    .stagger-4 { transition-delay: 0.26s; }
-    .stagger-5 { transition-delay: 0.33s; }
-    .stagger-6 { transition-delay: 0.40s; }
-    .stagger-7 { transition-delay: 0.47s; }
-    .stagger-8 { transition-delay: 0.54s; }
-
-    /* Metric counter animation */
-    .metric-val { transition: color 0.3s ease; }
-    .metric-card.counting .metric-val {
-      animation: countUp 0.5s var(--ease) both;
-    }
-
-    /* Skill card colored glow on hover */
-    .skill-card[data-group="Backend"]:hover     { border-color: #ffb454; box-shadow: 0 0 24px rgba(255,180,84,0.22); }
-    .skill-card[data-group="Frontend"]:hover    { border-color: #b79cff; box-shadow: 0 0 24px rgba(183,156,255,0.22); }
-    .skill-card[data-group="Mobile and AI"]:hover { border-color: #f78fb3; box-shadow: 0 0 24px rgba(247,143,179,0.22); }
-    .skill-card[data-group="Data"]:hover        { border-color: #4fd1c5; box-shadow: 0 0 24px rgba(79,209,197,0.22); }
-    .skill-card[data-group="DevOps"]:hover      { border-color: #6fb3ff; box-shadow: 0 0 24px rgba(111,179,255,0.22); }
-    .skill-card[data-group="Security"]:hover    { border-color: #ff7a90; box-shadow: 0 0 24px rgba(255,122,144,0.22); }
-    .skill-card[data-group="Testing"]:hover     { border-color: #8be28b; box-shadow: 0 0 24px rgba(139,226,139,0.22); }
-    .skill-card[data-group="Core"]:hover        { border-color: #e6e06a; box-shadow: 0 0 24px rgba(230,224,106,0.22); }
-
-    /* Project card enhanced hover */
-    .project-card {
-      transition: all 0.28s var(--ease);
-    }
-    .project-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
-    }
-    .project-card.featured:hover { border-color: rgba(255,180,84,0.55); }
-
-    /* Timeline slide-in */
-    .timeline-item {
-      transition: all 0.3s ease;
-    }
-    .timeline-item:hover {
-      background: var(--bg-panel-hover);
-      border-color: var(--amber);
-    }
-
-    /* Subtle animated gradient bg for hero */
-    #home::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      height: 1px;
-      background: linear-gradient(90deg, transparent 0%, var(--line) 30%, var(--amber) 50%, var(--line) 70%, transparent 100%);
-      opacity: 0.5;
-    }
-
-    /* Ambient glow orbs */
-    .ambient-orb {
-      position: absolute;
-      border-radius: 50%;
-      pointer-events: none;
-      z-index: 0;
-      filter: blur(80px);
-      animation: orbFloat 8s ease-in-out infinite alternate;
-    }
-    @keyframes orbFloat {
-      0%   { transform: translate(0, 0) scale(1); }
-      100% { transform: translate(20px, -15px) scale(1.08); }
-    }
-
-    /* Pulse animation for status dot */
-    @keyframes pulseGlow {
-      0%, 100% { box-shadow: 0 0 6px var(--mint); opacity: 1; }
-      50%       { box-shadow: 0 0 14px var(--mint); opacity: 0.7; }
-    }
-    .status-dot::before {
-      animation: pulseGlow 2s ease-in-out infinite;
-    }
-
-    /* Graph pulse dot blink */
-    @keyframes pulseDot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50%       { opacity: 0.5; transform: scale(0.8); }
-    }
-    .graph-badge .pulse {
-      animation: pulseDot 1.4s ease-in-out infinite;
-    }
-
-    /* Scroll progress shimmer */
-    #scroll-progress {
-      background: linear-gradient(90deg, var(--amber), var(--teal), var(--purple));
-      background-size: 200% 100%;
-      animation: shimmer 2.5s linear infinite;
-    }
-    @keyframes shimmer {
-      0%   { background-position: 0% 0%; }
-      100% { background-position: 200% 0%; }
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,300..800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/css/site.css"/>
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/skill-graph.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="progress" aria-hidden="true"></div>
 
-  <!-- Top Scroll Progress -->
-  <div id="scroll-progress"></div>
-
-  <!-- Header Navigation -->
   <header id="navbar">
-    <div class="nav-container">
-      <a href="#home" class="brand">Gokulraj<span>.</span></a>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="active">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills &amp; Architecture</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#resume">Resume</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <a href="assets/resume/Gokulraj_V_Java.pdf" download="Gokulraj_V_Java_Resume.pdf" class="nav-cta">Resume ↗</a>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
-        </button>
-      </div>
-    </div>
+    <a href="#home" class="brand">Gokulraj V</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+      <span id="navMark" aria-hidden="true"></span>
+    </nav>
+    <button id="navToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
   </header>
 
-  <!-- Hero Section -->
-  <section id="home">
-    <!-- Ambient glow orbs -->
-    <div class="ambient-orb" style="width:500px;height:500px;top:10%;right:-80px;background:radial-gradient(circle, rgba(79,209,197,0.14) 0%, transparent 70%);animation-duration:9s;"></div>
-    <div class="ambient-orb" style="width:380px;height:380px;bottom:5%;left:-80px;background:radial-gradient(circle, rgba(255,180,84,0.1) 0%, transparent 70%);animation-duration:11s;animation-delay:2s;"></div>
-    <div class="section-inner" style="width: 100%; padding-top: 5rem; padding-bottom: 4rem;">
-    <div class="hero-grid" style="width:100%;">
-      <div class="hero-content">
-        <div class="hero-greeting">// Hello, I'm</div>
-        <h1 class="hero-name">Gokulraj V</h1>
-        <div class="role-wrapper">
-          <span id="roleTxt" class="hero-role">Java Developer | Full-Stack Developer</span>
+  <main id="main">
+    <section id="home">
+      <div class="hero-photo">
+        <picture>
+          <source srcset="assets/images/gokulraj_portrait.webp" type="image/webp"/>
+          <img src="assets/images/gokulraj_portrait.png" width="720" height="720" alt="Portrait of Gokulraj V" fetchpriority="high"/>
+        </picture>
+      </div>
+      <div class="hero-copy">
+        <h1>Gokulraj V</h1>
+        <p class="hero-role">Java full stack developer and Android developer</p>
+        <p class="hero-bio">I build web applications with Spring Boot and MySQL, and Android apps in Kotlin. Trained at Zoho Corporation (ZSGS), and ready to join immediately.</p>
+        <div class="actions">
+          <a href="#projects" class="btn btn-primary">See my projects</a>
+          <a href="assets/resume/Gokulraj_V_Java.pdf" download="Gokulraj_V_Resume.pdf" class="btn btn-quiet">Download resume</a>
         </div>
-        <p class="hero-bio">
-          I build scalable backend applications, distributed caching systems, and responsive web experiences using Java, Spring Boot, MySQL, and modern web technologies. Computer Science Engineering graduate from Sri Shakthi Institute of Engineering and Technology, trained at Zoho Corporation (ZSGS).
-        </p>
-
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View Projects</a>
-          <a href="assets/resume/Gokulraj_V_Java.pdf" download="Gokulraj_V_Java_Resume.pdf" class="btn btn-secondary">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            <span>Download Resume</span>
-          </a>
-        </div>
-
-        <div class="hero-social">
-          <a href="https://github.com/gokulrajvel" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-            <span>GitHub</span>
-          </a>
-          <span class="social-sep">/</span>
-          <a href="https://www.linkedin.com/in/gokulraj-v-b12ba8236" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-            <span>LinkedIn</span>
-          </a>
-          <span class="social-sep">/</span>
-          <a href="https://leetcode.com/u/vgokulraj360/" target="_blank" rel="noopener noreferrer" class="social-link" title="LeetCode">
-            <span>LeetCode (150+)</span>
-          </a>
-          <span class="social-sep">/</span>
-          <a href="https://www.hackerrank.com/vgokulraj360" target="_blank" rel="noopener noreferrer" class="social-link" title="HackerRank">
-            <span>HackerRank</span>
-          </a>
+        <div class="social">
+          <a href="https://github.com/gokulrajvel" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/gokulraj-v-b12ba8236" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>LinkedIn</a>
+          <a href="https://leetcode.com/u/vgokulraj360/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+          <a href="https://www.hackerrank.com/vgokulraj360" target="_blank" rel="noopener noreferrer">HackerRank</a>
         </div>
       </div>
+    </section>
 
-      <!-- Hero Portrait Column with 3D Tilt -->
-      <div class="hero-photo-wrap">
-        <div class="tilt-card" id="portraitCard">
-          <picture>
-            <source srcset="assets/images/gokulraj_portrait.webp" type="image/webp"/>
-            <img src="assets/images/gokulraj_portrait.png" alt="Gokulraj V — Java Backend & Full Stack Developer" class="hero-photo"/>
-          </picture>
-          <div class="photo-caption">
-            <span>Gokulraj V</span>
-            <span class="status-dot">Open to Work</span>
-          </div>
-        </div>
-      </div>
-    </div>
-    </div><!-- /.section-inner -->
-  </section>
+    <section id="about" class="wrap">
+      <p class="statement" data-reveal>I graduated in computer science in 2025, then spent six months at Zoho’s training school learning to build, debug and document Java software properly.</p>
+      <dl class="facts" data-reveal>
+        <div><dt>Based in</dt><dd>Tirupathur, Tamil Nadu</dd></div>
+        <div><dt>Looking for</dt><dd>Java, full stack or Android roles, remote or on site</dd></div>
+        <div><dt>Available</dt><dd>Immediately</dd></div>
+        <div><dt>Practice</dt><dd>150+ LeetCode problems solved in Java</dd></div>
+      </dl>
+    </section>
 
-  <!-- About Section -->
-  <section id="about">
-    <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow">01 · Overview</div>
-      <h2 class="section-title">Background &amp; Expertise</h2>
-      <p class="section-desc">Engineering resilient server-side architectures, real-time distributed caches, and clean client-facing applications.</p>
-    </div>
+    <section id="projects" class="wrap">
+      <h2 data-reveal>Projects</h2>
 
-    <div class="about-grid">
-      <div class="about-text">
-        <p>
-          I am <strong>Gokulraj V</strong>, a Computer Science Engineering graduate (2025) from <strong>Sri Shakthi Institute of Engineering and Technology, Coimbatore</strong> (CGPA 7.19), specializing in backend systems development and full-stack integration.
-        </p>
-        <p>
-          I completed rigorous technical training at <strong>Zoho Corporation (Zoho Schools of Graduate Studies / ZSGS)</strong>, mastering Advanced Java, Multithreading, N-tier REST architectural patterns, root-cause debugging, and containerized deployment workflows with Docker and Git.
-        </p>
-        <p>
-          My engineering work includes architecting multi-tenant decoupled backends with <strong>Spring Boot and MySQL</strong>, automating high-availability <strong>Redis Cluster</strong> failover topologies using Ansible and Python, and launching commercial web solutions for production clients.
-        </p>
-
-        <div class="about-tags">
-          <span class="pill reveal stagger-1">📍 Tirupathur, Tamil Nadu</span>
-          <span class="pill reveal stagger-2">🎓 B.E. CSE (CGPA 7.19)</span>
-          <span class="pill reveal stagger-3">🏢 Zoho (ZSGS) Technical Training</span>
-          <span class="pill reveal stagger-4">⚡ Immediate Joiner</span>
-          <span class="pill reveal stagger-5">🌐 Open to Remote &amp; Relocation</span>
-        </div>
-      </div>
-
-      <div class="about-metrics">
-        <div class="metric-card panel reveal stagger-1" data-counter="150" data-suffix="+">
-          <div class="metric-val" data-target="150" data-suffix="+">150+</div>
-          <div class="metric-label">LeetCode Problems Solved</div>
-        </div>
-        <div class="metric-card panel reveal stagger-2" data-counter="11" data-suffix="">
-          <div class="metric-val teal" data-target="11" data-suffix="">11</div>
-          <div class="metric-label">Live Repos in 3D Knowledge Map</div>
-        </div>
-        <div class="metric-card panel reveal stagger-3" data-counter="35" data-suffix="">
-          <div class="metric-val purple" data-target="35" data-suffix="">35</div>
-          <div class="metric-label">Verified Technologies Mastered</div>
-        </div>
-        <div class="metric-card panel reveal stagger-4">
-          <div class="metric-val gold">🦈 Pull Shark</div>
-          <div class="metric-label">GitHub Contribution Badge</div>
-        </div>
-      </div>
-    </div>
-    </div><!-- /.section-inner -->
-  </section>
-
-  <!-- Skills & Architecture Section (With Dedicated 3D Knowledge Graph Frame) -->
-  <section id="skills">
-    <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow">02 · Technical Architecture</div>
-      <h2 class="section-title">Skills &amp; Architecture Map</h2>
-      <p class="section-desc">Interactive 3D dependency mapping of 11 repositories to 35 verified skills with live energy pulses. Hover any project or skill card to trace connections.</p>
-    </div>
-
-    <!-- Contained 3D Knowledge Graph Frame -->
-    <div class="graph-frame" id="graphFrame">
-      <canvas id="gl"></canvas>
-
-      <div class="graph-toolbar">
-        <div class="graph-badge">
-          <span class="pulse"></span>
-          <span>Interactive 3D Dependency Graph · Drag to Orbit · Scroll to Zoom</span>
-        </div>
-        <div class="graph-controls">
-          <button class="graph-ctrl-btn" id="toggleRotateBtn">Pause Rotation</button>
-          <button class="graph-ctrl-btn" id="resetViewBtn">Reset View</button>
-        </div>
-      </div>
-
-      <div class="graph-hud-bar" id="hudBar">
-        <span id="hudtxt">11 GitHub repos linked to 35 skills. Hover a project or a skill group to see how they connect.</span>
-      </div>
-    </div>
-
-    <!-- 8 Categorized Skill Panels -->
-    <div class="skills-grid">
-      <!-- 1. Backend -->
-      <div class="skill-card panel reveal stagger-1" data-group="Backend">
-        <div class="skill-card-header">
-          <div class="skill-group-name">
-            <span class="skill-indicator" style="background:#ffb454; box-shadow:0 0 8px #ffb454;"></span>
-            <span>Backend</span>
-          </div>
-          <span class="skill-badge-count">8 Skills</span>
-        </div>
-        <div class="skill-items">Java, Spring Boot, Spring Data JPA, Spring Security, Hibernate, JDBC, Maven, Microservices</div>
-      </div>
-
-      <!-- 2. Frontend -->
-      <div class="skill-card panel reveal stagger-2" data-group="Frontend">
-        <div class="skill-card-header">
-          <div class="skill-group-name">
-            <span class="skill-indicator" style="background:#b79cff; box-shadow:0 0 8px #b79cff;"></span>
-            <span>Frontend</span>
-          </div>
-          <span class="skill-badge-count">5 Skills</span>
-        </div>
-        <div class="skill-items">JavaScript, HTML5, CSS3, DOM Manipulation, Vite</div>
-      </div>
-
-      <!-- 3. Mobile & AI -->
-      <div class="skill-card panel reveal stagger-3" data-group="Mobile and AI">
-        <div class="skill-card-header">
-          <div class="skill-group-name">
-            <span class="skill-indicator" style="background:#f78fb3; box-shadow:0 0 8px #f78fb3;"></span>
-            <span>Mobile &amp; AI</span>
-          </div>
-          <span class="skill-badge-count">4 Skills</span>
-        </div>
-        <div class="skill-items">Kotlin, Android SDK, Google Gemini API, Room DB, Barcode Scanner</div>
-      </div>
-
-      <!-- 4. Data -->
-      <div class="skill-card panel reveal stagger-4" data-group="Data">
-        <div class="skill-card-header">
-          <div class="skill-group-name">
-            <span class="skill-indicator" style="background:#4fd1c5; box-shadow:0 0 8px #4fd1c5;"></span>
-            <span>Data &amp; Cache</span>
-          </div>
-          <span class="skill-badge-count">3 Skills</span>
-        </div>
-        <div class="skill-items">MySQL, Redis Clustering &amp; Failover, SQL, Schema Design</div>
-      </div>
-
-      <!-- 5. DevOps -->
-      <div class="skill-card panel reveal stagger-5" data-group="DevOps">
-        <div class="skill-card-header">
-          <div class="skill-group-name">
-            <span class="skill-indicator" style="background:#6fb3ff; box-shadow:0 0 8px #6fb3ff;"></span>
-            <span>DevOps &amp; Systems</span>
-          </div>
-          <span class="skill-badge-count">7 Skills</span>
-        </div>
-        <div class="skill-items">Docker, Podman, Ansible, Linux, Bash Scripting, Python, Git &amp; GitHub</div>
-      </div>
-
-      <!-- 6. Security -->
-      <div class="skill-card panel reveal stagger-6" data-group="Security">
-        <div class="skill-card-header">
-          <div class="skill-group-name">
-            <span class="skill-indicator" style="background:#ff7a90; box-shadow:0 0 8px #ff7a90;"></span>
-            <span>Security</span>
-          </div>
-          <span class="skill-badge-count">3 Skills</span>
-        </div>
-        <div class="skill-items">JWT Authentication, Role-Based Access Control (RBAC), BCrypt Hashing</div>
-      </div>
-
-      <!-- 7. Testing -->
-      <div class="skill-card panel reveal stagger-7" data-group="Testing">
-        <div class="skill-card-header">
-          <div class="skill-group-name">
-            <span class="skill-indicator" style="background:#8be28b; box-shadow:0 0 8px #8be28b;"></span>
-            <span>Testing &amp; QA</span>
-          </div>
-          <span class="skill-badge-count">2 Skills</span>
-        </div>
-        <div class="skill-items">JUnit, Mockito, Postman API Testing, Integration Testing</div>
-      </div>
-
-      <!-- 8. Core -->
-      <div class="skill-card panel reveal stagger-8" data-group="Core">
-        <div class="skill-card-header">
-          <div class="skill-group-name">
-            <span class="skill-indicator" style="background:#e6e06a; box-shadow:0 0 8px #e6e06a;"></span>
-            <span>Core Fundamentals</span>
-          </div>
-          <span class="skill-badge-count">3 Skills</span>
-        </div>
-        <div class="skill-items">Data Structures &amp; Algorithms, OOP Principles, MVC/MVP, DTO Pattern, Multithreading</div>
-      </div>
-    </div>
-    </div><!-- /.section-inner -->
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow">03 · Portfolio Showcase</div>
-      <h2 class="section-title">Projects &amp; Architectures</h2>
-      <p class="section-desc">Interactive portfolio of enterprise backend systems, freelance client delivery, and applied AI applications.</p>
-    </div>
-
-    <!-- Filters -->
-    <div class="project-filters reveal">
-      <button class="filter-btn active" data-filter="all">All Projects (11)</button>
-      <button class="filter-btn" data-filter="freelance">Freelance Client Work</button>
-      <button class="filter-btn" data-filter="backend">Backend &amp; Microservices</button>
-      <button class="filter-btn" data-filter="devops">DevOps &amp; Systems</button>
-      <button class="filter-btn" data-filter="mobile">Mobile &amp; Applied AI</button>
-      <button class="filter-btn" data-filter="core">Core Java &amp; DSA</button>
-    </div>
-
-    <div class="projects-grid">
-      <!-- 1. GMart Decoupled -->
-      <div class="project-card panel featured" data-cat="backend" data-repo="GMart">
-        <div class="project-header">
-          <span class="project-tag">Full-Stack Enterprise</span>
-          <h3 class="project-title">GMart Inventory &amp; Billing Platform</h3>
-          <p class="project-desc">
-            Decoupled Spring Boot enterprise backend with full Role-Based Access Control (RBAC), multi-tier inventory workflow, and automated billing engine.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">Java</span>
-            <span class="stack-chip">Spring Boot</span>
-            <span class="stack-chip">JPA</span>
-            <span class="stack-chip">MySQL</span>
-            <span class="stack-chip">Vite JS</span>
-            <span class="stack-chip">Docker</span>
-            <span class="stack-chip">RBAC</span>
-          </div>
-          <div class="project-links">
-            <a href="https://gmart-inventory.onrender.com/index.html" target="_blank" rel="noopener noreferrer" class="p-link primary">Live Demo ↗</a>
-            <button class="p-link" onclick="openCredsModal()">Test Logins 🔑</button>
-            <a href="https://github.com/gokulrajvel/GMart-Decoupled-backend" target="_blank" rel="noopener noreferrer" class="p-link">GitHub ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 2. Redis Cluster Lifecycle -->
-      <div class="project-card panel featured" data-cat="devops" data-repo="Redis-Cluster-Lifecycle">
-        <div class="project-header">
-          <span class="project-tag">DevOps &amp; High Availability</span>
-          <h3 class="project-title">Redis Cluster Lifecycle Tool</h3>
-          <p class="project-desc">
-            Zero-downtime cluster orchestration automating rolling failovers, master-replica health checks, and cluster topology reconfiguration using Ansible &amp; Docker.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">Redis</span>
-            <span class="stack-chip">Docker</span>
-            <span class="stack-chip">Podman</span>
-            <span class="stack-chip">Ansible</span>
-            <span class="stack-chip">Python</span>
-            <span class="stack-chip">Bash</span>
-            <span class="stack-chip">Linux</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/gokulrajvel/Redis-Cluster-Lifecycle" target="_blank" rel="noopener noreferrer" class="p-link primary">GitHub Repository ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 3. Saravana Engineering -->
-      <div class="project-card panel featured" data-cat="freelance" data-repo="Saravana Engineering">
-        <div class="project-header">
-          <span class="project-tag freelance">Freelance Client Delivery</span>
-          <h3 class="project-title">Saravana Engineering Client Portal</h3>
-          <p class="project-desc">
-            Production website designed and launched live for an industrial machining firm, featuring mobile-first catalogs, workshop inquiry forms, and Netlify CI/CD.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">HTML5</span>
-            <span class="stack-chip">CSS3</span>
-            <span class="stack-chip">JavaScript</span>
-            <span class="stack-chip">Netlify</span>
-            <span class="stack-chip">Client Delivery</span>
-          </div>
-          <div class="project-links">
-            <a href="https://saravana-engineering.netlify.app/" target="_blank" rel="noopener noreferrer" class="p-link primary">Live Client Site ↗</a>
-            <button class="p-link" onclick="openWorkshopModal()">Workshop Photos 📸</button>
-            <a href="https://github.com/gokulrajvel/Saravana-Engineering" target="_blank" rel="noopener noreferrer" class="p-link">GitHub ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 4. Yosan Finance -->
-      <div class="project-card panel" data-cat="backend" data-repo="Yosan">
-        <div class="project-header">
-          <span class="project-tag">Distributed Systems</span>
-          <h3 class="project-title">Yosan — Personal Finance Engine</h3>
-          <p class="project-desc">
-            Multi-tenant financial tracking engine with Spring Boot REST APIs, Redis cache layer for sub-millisecond account balance lookups, and Docker containers.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">Java</span>
-            <span class="stack-chip">Spring Boot</span>
-            <span class="stack-chip">MySQL</span>
-            <span class="stack-chip">Redis</span>
-            <span class="stack-chip">Docker</span>
-            <span class="stack-chip">Maven</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/yosanfinance-sudo" target="_blank" rel="noopener noreferrer" class="p-link">GitHub Organization ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 5. Finance OS -->
-      <div class="project-card panel" data-cat="mobile" data-repo="finance-os">
-        <div class="project-header">
-          <span class="project-tag">Mobile &amp; Applied AI</span>
-          <h3 class="project-title">Finance OS — Android &amp; Gemini AI</h3>
-          <p class="project-desc">
-            Native Android dashboard integrating Google Gemini API to parse financial statement screenshots and automate spending categorization with Room DB storage.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">Kotlin</span>
-            <span class="stack-chip">Android SDK</span>
-            <span class="stack-chip">Gemini AI</span>
-            <span class="stack-chip">Room DB</span>
-            <span class="stack-chip">Jetpack</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/gokulrajvel/finance-os" target="_blank" rel="noopener noreferrer" class="p-link">GitHub Repository ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 6. GMart Mobile Companion -->
-      <div class="project-card panel" data-cat="mobile" data-repo="MobileApp">
-        <div class="project-header">
-          <span class="project-tag">Mobile Companion</span>
-          <h3 class="project-title">GMart Mobile Inventory Companion</h3>
-          <p class="project-desc">
-            Android warehouse companion supporting camera-based hardware barcode scanning, offline-first SQLite synchronization, and instant low-stock notifications.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">Kotlin</span>
-            <span class="stack-chip">Android</span>
-            <span class="stack-chip">Barcode Scan</span>
-            <span class="stack-chip">Room DB</span>
-            <span class="stack-chip">Material 3</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/gokulrajvel/MobileApp" target="_blank" rel="noopener noreferrer" class="p-link">GitHub Repository ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 7. SIET Placement Portal -->
-      <div class="project-card panel" data-cat="backend" data-repo="SIET Placement">
-        <div class="project-header">
-          <span class="project-tag">Campus Automation</span>
-          <h3 class="project-title">SIET Placement Management Portal</h3>
-          <p class="project-desc">
-            Enterprise console portal managing corporate recruitment drives, applicant eligibility filters, and interview stages using MVP architecture and JDBC.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">Java</span>
-            <span class="stack-chip">MySQL</span>
-            <span class="stack-chip">JDBC</span>
-            <span class="stack-chip">MVP Architecture</span>
-            <span class="stack-chip">DTOs</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/gokulrajvel/SIET_Placement_Management" target="_blank" rel="noopener noreferrer" class="p-link">GitHub Repository ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 8. Bank ATM Simulator -->
-      <div class="project-card panel" data-cat="core" data-repo="Bank ATM">
-        <div class="project-header">
-          <span class="project-tag">Security &amp; DOM</span>
-          <h3 class="project-title">Bank ATM Simulator</h3>
-          <p class="project-desc">
-            Interactive ATM engine built with pure object-oriented JavaScript, PIN hashing, brute-force lockout safeguards, and real-time transaction ledger.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">HTML5</span>
-            <span class="stack-chip">CSS3</span>
-            <span class="stack-chip">JavaScript</span>
-            <span class="stack-chip">DOM</span>
-            <span class="stack-chip">OOP</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/gokulrajvel/Bank_ATM" target="_blank" rel="noopener noreferrer" class="p-link">GitHub Repository ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 9. Camera Rental -->
-      <div class="project-card panel" data-cat="core" data-repo="Camera Rental">
-        <div class="project-header">
-          <span class="project-tag">Enterprise OOP</span>
-          <h3 class="project-title">Camera Rental Enterprise System</h3>
-          <p class="project-desc">
-            Production equipment inventory management software utilizing MVC patterns, automated depreciation schedules, and return penalty calculation engines.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">Java</span>
-            <span class="stack-chip">MVC</span>
-            <span class="stack-chip">OOP</span>
-            <span class="stack-chip">Collections</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/gokulrajvel/Camera_Rental" target="_blank" rel="noopener noreferrer" class="p-link">GitHub Repository ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 10. Vehicle Fleet -->
-      <div class="project-card panel" data-cat="backend" data-repo="Vehicle Fleet">
-        <div class="project-header">
-          <span class="project-tag">Database &amp; RBAC</span>
-          <h3 class="project-title">Vehicle Fleet &amp; Rental Booking</h3>
-          <p class="project-desc">
-            Fleet management application featuring SQL injection defense via parameterized JDBC queries, transactional booking guarantees, and customer portals.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">Java</span>
-            <span class="stack-chip">MySQL</span>
-            <span class="stack-chip">JDBC</span>
-            <span class="stack-chip">RBAC</span>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/gokulrajvel/Vehicle_Management" target="_blank" rel="noopener noreferrer" class="p-link">GitHub Repository ↗</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 11. Problem Solving & DSA -->
-      <div class="project-card panel" data-cat="core" data-repo="problem-solving">
-        <div class="project-header">
-          <span class="project-tag">Algorithms &amp; DSA</span>
-          <h3 class="project-title">Problem Solving &amp; DSA Repository</h3>
-          <p class="project-desc">
-            Curated repository of 150+ optimal Java solutions covering sliding window, binary trees, graph traversals, bit manipulation, and dynamic programming.
-          </p>
-        </div>
-        <div>
-          <div class="project-stack">
-            <span class="stack-chip">Java</span>
-            <span class="stack-chip">DSA</span>
-            <span class="stack-chip">LeetCode (150+)</span>
-            <span class="stack-chip">HackerRank</span>
-          </div>
-          <div class="project-links">
-            <a href="https://leetcode.com/u/vgokulraj360/" target="_blank" rel="noopener noreferrer" class="p-link primary">LeetCode Profile ↗</a>
-            <a href="https://github.com/gokulrajvel/problem-solving" target="_blank" rel="noopener noreferrer" class="p-link">GitHub ↗</a>
-          </div>
-        </div>
-      </div>
-    </div>
-    </div><!-- /.section-inner -->
-  </section>
-
-  <!-- Experience Section -->
-  <section id="experience">
-    <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow">04 · Journey</div>
-      <h2 class="section-title">Experience &amp; Education</h2>
-      <p class="section-desc">Practical software engineering experience, client delivery, and certified foundation.</p>
-    </div>
-
-    <div class="timeline">
-      <!-- Zoho -->
-      <div class="timeline-item panel reveal reveal-left stagger-1">
-        <div class="timeline-header">
-          <div class="timeline-role">Technical Trainee</div>
-          <div class="timeline-period">Jan 2026 – Jun 2026</div>
-        </div>
-        <div class="timeline-org">Zoho Corporation (Zoho Schools of Graduate Studies / ZSGS)</div>
-        <p class="timeline-desc">
-          Completed intensive technical training covering Advanced Java, Data Structures &amp; Algorithms, Multithreading, Debugging &amp; Root-Cause Analysis, N-tier REST APIs, Docker, and Git workflows. Built scalable enterprise modules following production-grade Zoho software standards.
-        </p>
-      </div>
-
-      <!-- Freelance -->
-      <div class="timeline-item panel reveal reveal-left stagger-2">
-        <div class="timeline-header">
-          <div class="timeline-role">Freelance Web Developer</div>
-          <div class="timeline-period">Completed Client Project</div>
-        </div>
-        <div class="timeline-org">Saravana Engineering · Netlify Production Delivery</div>
-        <p class="timeline-desc">
-          Direct client engagement: gathered industrial machining requirements, designed mobile-responsive product catalogs, built interactive inquiry forms, and launched the commercial site to production on Netlify.
-        </p>
-      </div>
-
-      <!-- Education -->
-      <div class="timeline-item panel reveal reveal-left stagger-3">
-        <div class="timeline-header">
-          <div class="timeline-role">B.E. Computer Science and Engineering</div>
-          <div class="timeline-period">2021 – 2025 · CGPA: 7.19</div>
-        </div>
-        <div class="timeline-org">Sri Shakthi Institute of Engineering and Technology, Coimbatore</div>
-        <p class="timeline-desc">
-          Graduated with strong foundations in Operating Systems, Database Management Systems, Computer Networks, Software Engineering, Object-Oriented Analysis, and Algorithmic Design.
-        </p>
-      </div>
-    </div>
-    </div><!-- /.section-inner -->
-  </section>
-
-  <!-- Certifications Section -->
-  <section id="certifications">
-    <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow">05 · Credentials</div>
-      <h2 class="section-title">Verified Certifications</h2>
-      <p class="section-desc">Industry-standard accreditations validating core Java competence and software foundations.</p>
-    </div>
-
-    <div class="cert-card panel reveal reveal-scale">
-      <div class="cert-icon">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-      </div>
-      <div>
-        <div class="cert-title">Oracle Certified Foundations Associate, Java</div>
-        <div class="cert-meta">Oracle University · Comprehensive Object-Oriented Java &amp; Core Platform APIs</div>
-      </div>
-      <div>
-        <button class="btn btn-secondary" onclick="openCertModal()">View Certificate 🔍</button>
-      </div>
-    </div>
-    </div><!-- /.section-inner -->
-  </section>
-
-  <!-- Resume Section -->
-  <section id="resume">
-    <div class="section-inner">
-    <div class="resume-box panel reveal">
-      <div class="resume-info">
-        <h3>Download Professional Resume</h3>
-        <p>
-          Verified resume detailing full-stack expertise (Java, Spring Boot, Redis, Docker, MySQL, JavaScript), enterprise training at Zoho Corporation (ZSGS), production projects, and educational credentials.
-        </p>
-      </div>
-      <div>
-        <a href="assets/resume/Gokulraj_V_Java.pdf" download="Gokulraj_V_Java_Resume.pdf" class="btn btn-primary">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span>Download PDF Resume</span>
-        </a>
-      </div>
-    </div>
-    </div><!-- /.section-inner -->
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact">
-    <div class="section-inner">
-    <div class="section-header reveal">
-      <div class="section-eyebrow">06 · Connect</div>
-      <h2 class="section-title">Let's Discuss Opportunities</h2>
-      <p class="section-desc">Open for entry-level Java Backend, Full Stack Developer, or Software Engineer roles in India or Remote.</p>
-    </div>
-
-    <div class="contact-grid">
-      <div class="contact-copy reveal reveal-left">
-        <p>
-          I am available to start immediately. Whether you have an open engineering position, need to scale your backend services, or want to discuss my technical projects — I'd love to connect.
-        </p>
-
-        <div class="email-display-card panel">
+      <article class="gmart" data-reveal>
+        <div class="gmart-intro">
           <div>
-            <div style="font-size:0.75rem; font-family:var(--font-mono); color:var(--mute); margin-bottom:0.2rem;">DIRECT INBOX</div>
-            <div class="email-text">vgokulraj360@gmail.com</div>
+            <h3>GMart inventory and billing</h3>
+            <p>A full-stack shop system: a Spring Boot API with 17 REST endpoints, a separate JavaScript frontend, JWT sign-in, and dashboards for four staff roles. It has six JPA entities on MySQL, 16 unit tests and a Docker setup.</p>
+            <p class="stack">Java, Spring Boot, Spring Data JPA, Spring Security, MySQL, JavaScript, Docker, JUnit 5, Mockito</p>
           </div>
-          <button class="btn btn-secondary" onclick="copyEmail()" id="copyBtn">Copy Email</button>
+          <div class="links">
+            <a class="btn btn-primary" href="https://gmart-inventory.onrender.com/index.html" target="_blank" rel="noopener noreferrer">Open the live app</a>
+            <button type="button" class="btn btn-quiet" data-open="credsModal">Get a test login</button>
+            <a class="btn btn-quiet" href="https://github.com/gokulrajvel/Gmart_Java_Fullstack" target="_blank" rel="noopener noreferrer">View code</a>
+          </div>
         </div>
 
-        <div class="contact-links">
-          <a href="mailto:vgokulraj360@gmail.com" class="btn btn-primary">Send Email Directly</a>
-          <a href="https://www.linkedin.com/in/gokulraj-v-b12ba8236" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Connect on LinkedIn</a>
-          <a href="https://github.com/gokulrajvel" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile</a>
+        <div class="trace" id="trace">
+          <h4>Follow a stock request through the backend</h4>
+          <div class="trace-picks" role="group" aria-label="Choose a request">
+            <button type="button" data-run="ok" aria-pressed="false">Send out 5 of 20 units</button>
+            <button type="button" data-run="stock" aria-pressed="false">Send out 50 of 20 units</button>
+            <button type="button" data-run="token" aria-pressed="false">Send without signing in</button>
+          </div>
+          <div class="trace-path">
+            <span class="rail" aria-hidden="true"><span></span></span>
+            <span class="packet" aria-hidden="true"></span>
+            <ol>
+              <li data-stop="0"><span class="node"></span><strong>JWT filter</strong><span>Is the token valid?</span></li>
+              <li data-stop="1"><span class="node"></span><strong>Controller</strong><span>Reads the request</span></li>
+              <li data-stop="2"><span class="node"></span><strong>Service</strong><span>Is there enough stock?</span></li>
+              <li data-stop="3"><span class="node"></span><strong>Repository</strong><span>Spring Data JPA</span></li>
+              <li data-stop="4"><span class="node"></span><strong>MySQL</strong><span>Stores the movement</span></li>
+            </ol>
+          </div>
+          <p class="trace-result" aria-live="polite"><code>POST /api/transactions</code><span id="traceText">Pick a request to see where it goes.</span></p>
+        </div>
+      </article>
+
+      <div class="filters" role="group" aria-label="Filter projects" data-reveal>
+        <button type="button" data-filter="all" aria-pressed="true">All other projects</button>
+        <button type="button" data-filter="backend" aria-pressed="false">Backend</button>
+        <button type="button" data-filter="android" aria-pressed="false">Android</button>
+        <button type="button" data-filter="devops" aria-pressed="false">DevOps</button>
+        <button type="button" data-filter="client" aria-pressed="false">Client work</button>
+        <button type="button" data-filter="fundamentals" aria-pressed="false">Fundamentals</button>
+      </div>
+      <div class="project-grid">
+        <article class="project half" data-cat="devops" style="view-transition-name:p-redis" data-reveal>
+          <div class="project-body">
+            <h3>Redis cluster lifecycle tool</h3>
+            <ul><li>Creates clusters and binds nodes with Bash and Ansible, replacing repetitive manual setup.</li><li>Used to study data sharding, hash-slot allocation and master-replica replication.</li><li>Tested through failover, replica promotion and cluster rebalancing.</li></ul>
+            <p class="stack">Redis, Docker, Podman, Ansible, Bash, Python, Linux</p>
+            <div class="links"><a href="https://github.com/gokulrajvel/Redis-Cluster-Lifecycle" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+        <article class="project half" data-cat="android" style="view-transition-name:p-yosan" data-reveal>
+          <div class="project-body">
+            <h3>Yosan, a personal finance app</h3>
+            <ul><li>Android app for tracking expenses, bank statements and loans, with offline storage. A team project, still in progress.</li><li>Built the app lock and session refresh handling.</li><li>Made OTP emails asynchronous and fixed cloud sync and Google Drive backup edge cases.</li></ul>
+            <p class="stack">Kotlin, Jetpack Compose, Room, Node.js, Express, SQLite, Docker</p>
+            <div class="links"><a href="https://github.com/yosanfinance-sudo/Yosan__dev" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+        <article class="project full" data-cat="client" style="view-transition-name:p-saravana" data-reveal>
+          <div class="project-media"><img src="assets/images/saravana_lathe_workshop.webp" width="1200" height="675" loading="lazy" alt="Metal lathe in the Saravana Engineering workshop"/></div>
+          <div class="project-body">
+            <h3>Saravana Engineering website</h3>
+            <p>A mobile-first site for an industrial machinery business. I gathered the requirements, designed and built it, added an enquiry form and deployed it on Netlify.</p>
+            <p class="stack">HTML5, CSS3, JavaScript, Netlify</p>
+            <div class="links"><a href="https://saravana-engineering.netlify.app/" target="_blank" rel="noopener noreferrer">Visit the site</a><button type="button" data-open="workshopModal">See workshop photos</button><a href="https://github.com/gokulrajvel/Saravana-Engineering" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+        <article class="project " data-cat="android" style="view-transition-name:p-financeos" data-reveal>
+          <div class="project-body">
+            <h3>Finance OS</h3>
+            <p>Android money dashboard that reads bank statements with the Gemini API, sorts spending into categories and tracks debt payoff.</p>
+            <p class="stack">Kotlin, Android, Gemini API, Room</p>
+            <div class="links"><a href="https://github.com/gokulrajvel/finance-os" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+        <article class="project " data-cat="android" style="view-transition-name:p-gmartmobile" data-reveal>
+          <div class="project-body">
+            <h3>GMart mobile</h3>
+            <p>Inventory companion app with camera barcode scanning, low-stock alerts and local caching.</p>
+            <p class="stack">Kotlin, Android, Room, Gemini API</p>
+            <div class="links"><a href="https://github.com/gokulrajvel/MobileApp" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+        <article class="project " data-cat="backend" style="view-transition-name:p-siet" data-reveal>
+          <div class="project-body">
+            <h3>SIET placement management</h3>
+            <p>Console application with separate portals for students and placement faculty, built on Model-View-Presenter.</p>
+            <p class="stack">Java, MySQL, JDBC, MVP, DTOs</p>
+            <div class="links"><a href="https://github.com/gokulrajvel/SIET_Placement_Management" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+        <article class="project " data-cat="backend" style="view-transition-name:p-vehicle" data-reveal>
+          <div class="project-body">
+            <h3>Vehicle management</h3>
+            <p>Fleet tracking and rental booking with separate admin and customer portals.</p>
+            <p class="stack">Java, MySQL, JDBC</p>
+            <div class="links"><a href="https://github.com/gokulrajvel/Vehicle_Management" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+        <article class="project " data-cat="fundamentals" style="view-transition-name:p-camera" data-reveal>
+          <div class="project-body">
+            <h3>Camera rental</h3>
+            <p>Console application for cataloguing photography gear, taking rental bookings and tracking stock.</p>
+            <p class="stack">Core Java, MVC</p>
+            <div class="links"><a href="https://github.com/gokulrajvel/Camera_Rental" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+        <article class="project " data-cat="fundamentals" style="view-transition-name:p-atm" data-reveal>
+          <div class="project-body">
+            <h3>Bank ATM simulator</h3>
+            <p>Browser ATM with PIN verification, withdrawals and balance enquiries, modelled with JavaScript classes.</p>
+            <p class="stack">HTML5, CSS3, JavaScript</p>
+            <div class="links"><a href="https://github.com/gokulrajvel/Bank_ATM" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+        <article class="project full slim" data-cat="fundamentals" style="view-transition-name:p-dsa" data-reveal>
+          <div class="project-body">
+            <h3>Problem solving in Java</h3>
+            <p>More than 150 LeetCode problems solved, covering arrays, hash maps, recursion, trees and dynamic programming.</p>
+            <p class="stack">Java, data structures, algorithms</p>
+            <div class="links"><a href="https://leetcode.com/u/vgokulraj360/" target="_blank" rel="noopener noreferrer">LeetCode profile</a><a href="https://github.com/gokulrajvel/problem-solving" target="_blank" rel="noopener noreferrer">View code</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap">
+      <h2 data-reveal>Skills, and where I used them</h2>
+      <div class="skills-layout">
+        <div class="skill-groups" data-reveal>
+          <button type="button" class="skill" data-group="Backend" aria-pressed="false"><span class="skill-name">Backend</span><span class="skill-list">Java, Spring Boot, Spring Data JPA, Spring Security, Hibernate, JDBC, REST APIs, Maven, multithreading</span></button>
+          <button type="button" class="skill" data-group="Android" aria-pressed="false"><span class="skill-name">Android</span><span class="skill-list">Kotlin, Android SDK, Jetpack Compose, Room, Google Gemini API</span></button>
+          <button type="button" class="skill" data-group="Frontend" aria-pressed="false"><span class="skill-name">Frontend</span><span class="skill-list">JavaScript, HTML5, CSS3, Fetch API, single-page apps, responsive design</span></button>
+          <button type="button" class="skill" data-group="Data" aria-pressed="false"><span class="skill-name">Databases</span><span class="skill-list">MySQL, Redis clustering and caching, SQL, relational design, normalization</span></button>
+          <button type="button" class="skill" data-group="DevOps" aria-pressed="false"><span class="skill-name">Tools and DevOps</span><span class="skill-list">Git, Docker, Docker Compose, Podman, Ansible, Linux, Bash, Python, Postman</span></button>
+          <button type="button" class="skill" data-group="Security" aria-pressed="false"><span class="skill-name">Security</span><span class="skill-list">JWT, role-based access control, BCrypt, parameterized queries</span></button>
+          <button type="button" class="skill" data-group="Testing" aria-pressed="false"><span class="skill-name">Testing</span><span class="skill-list">JUnit 5, Mockito</span></button>
+          <button type="button" class="skill" data-group="Core" aria-pressed="false"><span class="skill-name">Fundamentals</span><span class="skill-list">Data structures and algorithms, OOP, MVC, MVP, DTO pattern</span></button>
+        </div>
+        <div class="graph" id="graphFrame" data-reveal>
+          <canvas id="gl" role="img" aria-label="Rotating 3D map linking each project to the skills it uses"></canvas>
+          <button type="button" class="graph-toggle" id="toggleRotateBtn">Pause rotation</button>
+          <p id="hudtxt" aria-live="polite"></p>
         </div>
       </div>
+    </section>
 
-      <!-- Recruiter Quick Inquiry Builder -->
-      <div class="inquiry-panel panel reveal reveal-right">
-        <h3>Quick Recruiter Message Builder</h3>
-        <div class="form-group">
-          <label for="inqTopic">Inquiry Topic</label>
-          <select id="inqTopic" class="form-control">
-            <option value="interview">Schedule an Interview</option>
-            <option value="java_role">Java Backend Developer Opportunity</option>
-            <option value="fullstack_role">Full Stack Developer Role</option>
-            <option value="freelance">Freelance Web Project</option>
-          </select>
+    <section id="experience" class="wrap">
+      <h2 data-reveal>Experience and education</h2>
+      <ol class="timeline" id="timeline">
+        <li data-reveal>
+          <p class="when">Jul 2026 to Sep 2026</p>
+          <div><h3>Freelance web developer</h3><p class="org">Saravana Engineering</p>
+          <p>Owned a client website from requirements to deployment: a responsive, mobile-first site for an industrial machinery business, with an enquiry form, hosted on Netlify.</p></div>
+        </li>
+        <li data-reveal>
+          <p class="when">Jan 2026 to Jun 2026</p>
+          <div><h3>Technical trainee, Java full stack development</h3><p class="org">Zoho Corporation (ZSGS)</p>
+          <ul><li>Trained intensively in advanced Java, data structures and algorithms.</li><li>Built and integrated REST APIs using N-tier architecture.</li><li>Practised systematic debugging, exception handling and thread-safe programming.</li><li>Worked in Docker environments with Git, and wrote architecture and API documentation.</li></ul></div>
+        </li>
+        <li data-reveal>
+          <p class="when">2021 to 2025</p>
+          <div><h3>B.E. Computer Science and Engineering</h3><p class="org">Sri Shakthi Institute of Engineering and Technology</p>
+          <p>CGPA 7.19 out of 10.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="resume" class="wrap">
+      <a class="resume-sheet" href="assets/resume/Gokulraj_V_Java.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open the resume PDF" data-reveal><img src="assets/resume/resume-preview.webp" width="910" height="1287" loading="lazy" alt="First page of Gokulraj V’s resume"/></a>
+      <div data-reveal>
+        <h2>Resume</h2>
+        <p>One page, updated December 2026.</p>
+        <div class="actions">
+          <a href="assets/resume/Gokulraj_V_Java.pdf" download="Gokulraj_V_Resume.pdf" class="btn btn-primary">Download resume</a>
+          <a href="assets/resume/Gokulraj_V_Java.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-quiet">Open in a new tab</a>
         </div>
-        <div class="form-group">
-          <label for="inqCompany">Your Company / Organization</label>
-          <input type="text" id="inqCompany" class="form-control" placeholder="e.g. Acme Corp / Zoho / Startup"/>
-        </div>
-        <div class="form-group">
-          <label for="inqNote">Custom Note (Optional)</label>
-          <textarea id="inqNote" class="form-control" placeholder="Add any details about role, location, or stack..."></textarea>
-        </div>
-        <button class="btn btn-primary" style="width:100%;" onclick="sendInquiryMail()">Launch Email Client ↗</button>
+        <h3 id="certifications">Certifications</h3>
+        <ul class="certs">
+          <li>Oracle Java Foundations<span>Oracle University</span></li>
+          <li>SQL, Basic and Intermediate<span>HackerRank</span></li>
+          <li>Java Programming Masterclass<span>Udemy</span></li>
+          <li>HTML5, CSS3 and JavaScript<span>Udemy</span></li>
+        </ul>
       </div>
-    </div>
-    </div><!-- /.section-inner -->
-  </section>
+    </section>
 
-  <!-- Footer -->
+    <section id="contact">
+      <div class="contact-copy" data-reveal>
+        <h2>Hiring? Let’s talk.</h2>
+        <p>I’m open to entry-level Java, full stack and Android roles, in India or remote.</p>
+        <a class="email" href="mailto:vgokulraj360@gmail.com">vgokulraj360@gmail.com</a>
+        <div class="actions">
+          <button type="button" class="btn btn-dark" data-copy="vgokulraj360@gmail.com" data-copied="Email address copied">Copy email address</button>
+          <a href="https://www.linkedin.com/in/gokulraj-v-b12ba8236" target="_blank" rel="noopener noreferrer" class="btn btn-line">Message on LinkedIn</a>
+        </div>
+      </div>
+      <form id="inquiry" data-reveal>
+        <h3>Start an email to me</h3>
+        <label for="inqTopic">What is it about?</label>
+        <select id="inqTopic">
+          <option value="interview">An interview</option>
+          <option value="java_role">A Java backend role</option>
+          <option value="fullstack_role">A full stack role</option>
+          <option value="android_role">An Android role</option>
+          <option value="freelance">A freelance project</option>
+        </select>
+        <label for="inqCompany">Your company</label>
+        <input type="text" id="inqCompany" autocomplete="organization"/>
+        <label for="inqNote">Anything to add? (optional)</label>
+        <textarea id="inqNote" rows="3"></textarea>
+        <button class="btn btn-dark" type="submit">Open in my email app</button>
+      </form>
+    </section>
+  </main>
+
   <footer>
-    <div class="footer-inner">
-      <div>© 2026 Gokulraj V · Built with clean software standards &amp; Three.js 3D data visualization.</div>
-      <div>Trained at Zoho (ZSGS) · B.E. Computer Science &amp; Engineering</div>
-    </div>
+    <span>© 2026 Gokulraj V</span>
+    <a href="#home">Back to top</a>
   </footer>
 
-  <!-- Modal 1: GMart Credentials -->
-  <div class="modal-overlay" id="credsModal" onclick="closeCredsModal(event)">
-    <div class="modal-card" onclick="event.stopPropagation()">
-      <button class="modal-close" onclick="closeCredsModal()">&times;</button>
-      <h3 style="font-size:1.3rem; margin-bottom:0.5rem; color:var(--amber);">GMart Role-Based Test Logins</h3>
-      <p style="font-size:0.88rem; color:var(--mute); margin-bottom:1.2rem;">
-        Click any role credentials to test the RBAC permissions on the live Render deployment.
-      </p>
+  <dialog id="credsModal" aria-labelledby="credsTitle">
+    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+    <h3 id="credsTitle">GMart test logins</h3>
+    <p>Each role opens a different dashboard. The app may take a minute to wake up on its first visit.</p>
+    <ul class="creds">
+      <li><div><strong>Administrator</strong><span><code>gokulraj</code> / <code>Gokulraj@2</code></span></div><button type="button" class="btn btn-quiet" data-copy="Username: gokulraj&#10;Password: Gokulraj@2" data-copied="Administrator login copied">Copy</button></li>
+      <li><div><strong>Warehouse</strong><span><code>poovarasan</code> / <code>Poovarasan123</code></span></div><button type="button" class="btn btn-quiet" data-copy="Username: poovarasan&#10;Password: Poovarasan123" data-copied="Warehouse login copied">Copy</button></li>
+      <li><div><strong>Billing staff</strong><span><code>sunil</code> / <code>Sunil123</code></span></div><button type="button" class="btn btn-quiet" data-copy="Username: sunil&#10;Password: Sunil123" data-copied="Billing staff login copied">Copy</button></li>
+      <li><div><strong>Purchasing manager</strong><span><code>sanjay</code> / <code>Sanjay@123</code></span></div><button type="button" class="btn btn-quiet" data-copy="Username: sanjay&#10;Password: Sanjay@123" data-copied="Purchasing manager login copied">Copy</button></li>
+    </ul>
+    <a class="btn btn-primary" href="https://gmart-inventory.onrender.com/index.html" target="_blank" rel="noopener noreferrer">Open the live app</a>
+  </dialog>
 
-      <div class="cred-grid">
-        <div class="cred-row">
-          <div>
-            <div class="cred-role">System Administrator</div>
-            <div class="cred-detail">ID: <b>gokulraj</b> / PW: <b>Gokulraj@2</b></div>
-          </div>
-          <button class="btn btn-outline" onclick="copyCreds('gokulraj', 'Gokulraj@2')">Copy</button>
-        </div>
-
-        <div class="cred-row">
-          <div>
-            <div class="cred-role">Warehouse Manager</div>
-            <div class="cred-detail">ID: <b>poovarasan</b> / PW: <b>Poovarasan123</b></div>
-          </div>
-          <button class="btn btn-outline" onclick="copyCreds('poovarasan', 'Poovarasan123')">Copy</button>
-        </div>
-
-        <div class="cred-row">
-          <div>
-            <div class="cred-role">Billing Staff</div>
-            <div class="cred-detail">ID: <b>sunil</b> / PW: <b>Sunil123</b></div>
-          </div>
-          <button class="btn btn-outline" onclick="copyCreds('sunil', 'Sunil123')">Copy</button>
-        </div>
-
-        <div class="cred-row">
-          <div>
-            <div class="cred-role">Purchasing Manager</div>
-            <div class="cred-detail">ID: <b>sanjay</b> / PW: <b>Sanjay@123</b></div>
-          </div>
-          <button class="btn btn-outline" onclick="copyCreds('sanjay', 'Sanjay@123')">Copy</button>
-        </div>
-      </div>
-
-      <div style="margin-top:1.5rem; text-align:right;">
-        <a href="https://gmart-inventory.onrender.com/index.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Live GMart ↗</a>
-      </div>
+  <dialog id="workshopModal" aria-labelledby="workTitle">
+    <form method="dialog"><button class="close" aria-label="Close">&times;</button></form>
+    <h3 id="workTitle">Saravana Engineering workshop</h3>
+    <div class="photos">
+      <figure><img src="assets/images/saravana_lathe_workshop.webp" loading="lazy" alt="Metal lathe"/><figcaption>Metal lathe</figcaption></figure>
+      <figure><img src="assets/images/saravana_drill_press.webp" loading="lazy" alt="Industrial drill press"/><figcaption>Drill press</figcaption></figure>
     </div>
-  </div>
+  </dialog>
 
-  <!-- Modal 2: Saravana Workshop Photos -->
-  <div class="modal-overlay" id="workshopModal" onclick="closeWorkshopModal(event)">
-    <div class="modal-card" onclick="event.stopPropagation()">
-      <button class="modal-close" onclick="closeWorkshopModal()">&times;</button>
-      <h3 style="font-size:1.3rem; margin-bottom:0.5rem; color:var(--teal);">Saravana Engineering — Client Machinery</h3>
-      <p style="font-size:0.88rem; color:var(--mute); margin-bottom:1rem;">
-        On-site workshop photos captured for client catalog and mobile portal launch.
-      </p>
-
-      <div class="workshop-gallery-grid">
-        <div>
-          <img src="assets/images/saravana_lathe_workshop.webp" alt="Heavy Lathe Machine - Saravana Engineering" class="workshop-img"/>
-          <div style="font-size:0.78rem; font-family:var(--font-mono); color:var(--mute); margin-top:0.4rem;">Precision Metal Lathe</div>
-        </div>
-        <div>
-          <img src="assets/images/saravana_drill_press.webp" alt="Industrial Drill Press - Saravana Engineering" class="workshop-img"/>
-          <div style="font-size:0.78rem; font-family:var(--font-mono); color:var(--mute); margin-top:0.4rem;">Heavy Duty Drill Press</div>
-        </div>
-      </div>
-
-      <div style="margin-top:1.5rem; text-align:right;">
-        <a href="https://saravana-engineering.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit Client Website ↗</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal 3: Oracle Certification -->
-  <div class="modal-overlay" id="certModal" onclick="closeCertModal(event)">
-    <div class="modal-card" style="max-width:700px;" onclick="event.stopPropagation()">
-      <button class="modal-close" onclick="closeCertModal()">&times;</button>
-      <h3 style="font-size:1.3rem; margin-bottom:0.8rem; color:var(--amber);">Oracle Certified Foundations Associate, Java</h3>
-      <div style="border-radius:var(--radius-sm); overflow:hidden; border:1px solid var(--line);">
-        <img src="assets/certifications/oracle-java-foundations-card.png" alt="Oracle Java Foundations Certificate" style="width:100%; display:block;"/>
-      </div>
-      <div style="margin-top:1.2rem; display:flex; justify-content:space-between; align-items:center;">
-        <span style="font-family:var(--font-mono); font-size:0.82rem; color:var(--mute);">Oracle University Verification</span>
-        <button class="btn btn-secondary" onclick="closeCertModal()">Close</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast Notification -->
-  <div id="toast">Copied to clipboard!</div>
-
-  <!-- Three.js CDN -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-
-  <!-- Interactive 3D Skill Graph Engine (Safely scoped inside #graphFrame) -->
-  <script>
-  (function(){
-    var frameEl = document.getElementById('graphFrame');
-    var cv = document.getElementById('gl');
-    var hudtxt = document.getElementById('hudtxt');
-    var hudBar = document.getElementById('hudBar');
-    if (!window.THREE || !cv || !frameEl) return;
-
-    var w = frameEl.clientWidth || 800;
-    var h = frameEl.clientHeight || 480;
-
-    var renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
-    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
-    renderer.setSize(w, h, false);
-
-    var scene = new THREE.Scene();
-    var cam = new THREE.PerspectiveCamera(50, w / h, 0.1, 100);
-    cam.position.set(0, 3, 14);
-    cam.lookAt(0, 0, 0);
-
-    scene.add(new THREE.AmbientLight(0xffffff, 0.8));
-    var pl = new THREE.PointLight(0xffffff, 1.4, 50);
-    pl.position.set(0, 8, 8);
-    scene.add(pl);
-
-    var g = new THREE.Group();
-    scene.add(g);
-
-    var COL = {
-      Backend: 0xffb454,
-      Frontend: 0xb79cff,
-      'Mobile and AI': 0xf78fb3,
-      Data: 0x4fd1c5,
-      DevOps: 0x6fb3ff,
-      Security: 0xff7a90,
-      Testing: 0x8be28b,
-      Core: 0xe6e06a
-    };
-
-    var GR = [
-      ['Backend', ['Java', 'Spring Boot', 'JPA', 'Spring Security', 'Hibernate', 'JDBC', 'Maven', 'Microservices']],
-      ['Frontend', ['JavaScript', 'HTML5', 'CSS3', 'DOM', 'Vite']],
-      ['Mobile and AI', ['Kotlin', 'Android', 'Gemini API', 'Room DB']],
-      ['Data', ['MySQL', 'Redis', 'SQL']],
-      ['DevOps', ['Docker', 'Podman', 'Ansible', 'Linux', 'Bash', 'Python', 'Git']],
-      ['Security', ['JWT', 'RBAC', 'BCrypt']],
-      ['Testing', ['JUnit', 'Mockito']],
-      ['Core', ['DSA', 'OOP', 'MVC and MVP']]
-    ];
-
-    var REPOS = [
-      ['GMart', ['Java', 'Spring Boot', 'JPA', 'MySQL', 'JavaScript', 'Vite', 'RBAC', 'JWT', 'Maven', 'Docker']],
-      ['Redis-Cluster-Lifecycle', ['Redis', 'Docker', 'Podman', 'Ansible', 'Python', 'Bash', 'Linux']],
-      ['Saravana Engineering', ['HTML5', 'CSS3', 'JavaScript']],
-      ['Yosan', ['Java', 'Spring Boot', 'JPA', 'MySQL', 'Redis', 'JavaScript', 'HTML5', 'CSS3', 'Maven', 'Docker', 'Git']],
-      ['finance-os', ['Kotlin', 'Android', 'Gemini API', 'Room DB']],
-      ['MobileApp', ['Kotlin', 'Android', 'Gemini API', 'Room DB']],
-      ['SIET Placement', ['Java', 'MySQL', 'JDBC', 'MVC and MVP']],
-      ['Bank ATM', ['HTML5', 'CSS3', 'JavaScript', 'DOM', 'OOP']],
-      ['Camera Rental', ['Java', 'MVC and MVP', 'OOP']],
-      ['Vehicle Fleet', ['Java', 'MySQL', 'JDBC', 'RBAC']],
-      ['problem-solving', ['Java', 'DSA']]
-    ];
-
-    function makeLabel(text, scale, color) {
-      var c = document.createElement('canvas');
-      c.width = 512;
-      c.height = 128;
-      var ctx = c.getContext('2d');
-      ctx.font = '600 50px Sora, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillStyle = color;
-      ctx.fillText(text, 256, 64);
-
-      var tex = new THREE.CanvasTexture(c);
-      var mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false });
-      var sp = new THREE.Sprite(mat);
-      sp.scale.set(scale * 4, scale, 1);
-      return sp;
-    }
-
-    var items = {};
-    var skillPos = {};
-    var skillGroup = {};
-
-    // Center Hub
-    var hub = new THREE.Mesh(
-      new THREE.IcosahedronGeometry(0.75, 2),
-      new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xffb454, emissiveIntensity: 0.65, flatShading: true })
-    );
-    g.add(hub);
-    var hubLbl = makeLabel('gokulrajvel', 0.6, '#ece9ff');
-    hubLbl.position.set(0, 1.25, 0);
-    g.add(hubLbl);
-
-    // Arrange skills
-    GR.forEach(function(gr, gi) {
-      var n = gr[1].length;
-      gr[1].forEach(function(name, j) {
-        var a = gi / 8 * Math.PI * 2 + (j - (n - 1) / 2) * 0.22;
-        var r = 5.8 + (j % 2) * 1.1;
-        var y = Math.sin(gi * 1.7 + j) * 2 + (j % 2 ? 0.9 : -0.9);
-        var p = new THREE.Vector3(Math.cos(a) * r, y, Math.sin(a) * r);
-
-        var m = new THREE.Mesh(
-          new THREE.SphereGeometry(0.24, 16, 16),
-          new THREE.MeshBasicMaterial({ color: COL[gr[0]], transparent: true, opacity: 0.95 })
-        );
-        m.position.copy(p);
-        g.add(m);
-
-        var l = makeLabel(name, 0.46, '#ece9ff');
-        l.position.copy(p).add(new THREE.Vector3(0, 0.45, 0));
-        g.add(l);
-
-        items[name] = { m: m, l: l, kind: 'skill' };
-        skillPos[name] = p;
-        skillGroup[name] = gr[0];
-      });
-    });
-
-    // Arrange repos & edges
-    var hubLines = [];
-    var repoLines = {};
-
-    REPOS.forEach(function(rp, i) {
-      var a = i / 11 * Math.PI * 2 + 0.4;
-      var p = new THREE.Vector3(Math.cos(a) * 3.4, (i % 2 ? 1 : -1) * 1.2, Math.sin(a) * 3.4);
-
-      var m = new THREE.Mesh(
-        new THREE.OctahedronGeometry(0.38),
-        new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0x8d92d6, emissiveIntensity: 0.7, flatShading: true })
-      );
-      m.position.copy(p);
-      g.add(m);
-
-      var l = makeLabel(rp[0], 0.52, '#ece9ff');
-      l.position.copy(p).add(new THREE.Vector3(0, 0.65, 0));
-      g.add(l);
-
-      items[rp[0]] = { m: m, l: l, kind: 'repo' };
-      hubLines.push(new THREE.Vector3(), p);
-
-      var pts = [];
-      rp[1].forEach(function(s) {
-        if (skillPos[s]) pts.push(p, skillPos[s]);
-      });
-
-      var ln = new THREE.LineSegments(
-        new THREE.BufferGeometry().setFromPoints(pts),
-        new THREE.LineBasicMaterial({ color: 0x8d92d6, transparent: true, opacity: 0.28 })
-      );
-      g.add(ln);
-      repoLines[rp[0]] = ln;
-    });
-
-    g.add(new THREE.LineSegments(
-      new THREE.BufferGeometry().setFromPoints(hubLines),
-      new THREE.LineBasicMaterial({ color: 0xffb454, transparent: true, opacity: 0.35 })
-    ));
-
-    // Pulses
-    var E = [];
-    REPOS.forEach(function(r) {
-      r[1].forEach(function(sn) {
-        if (items[r[0]] && skillPos[sn]) {
-          E.push({ r: r[0], a: items[r[0]].m.position, b: skillPos[sn], o: Math.random(), sp: 0.12 + Math.random() * 0.15 });
-        }
-      });
-    });
-
-    var pp = new Float32Array(E.length * 3);
-    var pcol = new Float32Array(E.length * 3);
-    var tc = new THREE.Color();
-    E.forEach(function(e, q) {
-      var groupName = skillGroup[REPOS.filter(function(r) { return r[0] === e.r; })[0][1].filter(function(sn) { return skillPos[sn] === e.b; })[0]];
-      tc.setHex(COL[groupName] || 0xffb454);
-      pcol[q * 3] = tc.r;
-      pcol[q * 3 + 1] = tc.g;
-      pcol[q * 3 + 2] = tc.b;
-    });
-
-    var pgm = new THREE.BufferGeometry();
-    pgm.setAttribute('position', new THREE.BufferAttribute(pp, 3));
-    pgm.setAttribute('color', new THREE.BufferAttribute(pcol, 3));
-    g.add(new THREE.Points(pgm, new THREE.PointsMaterial({ size: 0.18, vertexColors: true, blending: THREE.AdditiveBlending, transparent: true, depthWrite: false })));
-
-    // Highlight & HUD
-    var act = null;
-    var DEF_HUD = '11 GitHub repos linked to 35 skills. Hover a project or a skill group to see how they connect.';
-
-    function setHL(repos, skills, text) {
-      act = null;
-      if (!repos && !skills) {
-        hudtxt.textContent = DEF_HUD;
-        hudBar.classList.remove('active');
-        return;
-      }
-      act = {};
-      (repos || []).forEach(function(r) { act[r] = 1; });
-      (skills || []).forEach(function(s) { act[s] = 1; });
-      hudtxt.innerHTML = text;
-      hudBar.classList.add('active');
-    }
-
-    function repoHL(name) {
-      var sk = {};
-      REPOS.forEach(function(r) {
-        if (r[0] === name) {
-          r[1].forEach(function(s) { sk[s] = 1; });
-        }
-      });
-      setHL([name], Object.keys(sk), '<b>' + name + '</b> uses ' + Object.keys(sk).join(', '));
-    }
-
-    function groupHL(gn) {
-      var sk = [];
-      var rs = [];
-      GR.forEach(function(x) { if (x[0] === gn) sk = x[1]; });
-      REPOS.forEach(function(r) {
-        if (r[1].some(function(s) { return sk.indexOf(s) > -1; })) rs.push(r[0]);
-      });
-      setHL(rs, sk, '<b>' + gn + '</b> skills appear in ' + rs.join(', '));
-    }
-
-    // Bind cards on page to highlight in graph
-    document.querySelectorAll('.project-card').forEach(function(card) {
-      var repo = card.getAttribute('data-repo');
-      if (repo && items[repo]) {
-        card.addEventListener('mouseenter', function() { repoHL(repo); });
-        card.addEventListener('mouseleave', function() { setHL(null); });
-      }
-    });
-
-    document.querySelectorAll('.skill-card').forEach(function(card) {
-      var grp = card.getAttribute('data-group');
-      if (grp) {
-        card.addEventListener('mouseenter', function() { groupHL(grp); });
-        card.addEventListener('mouseleave', function() { setHL(null); });
-      }
-    });
-
-    // Raycast & Drag Orbit in Frame
-    var isDragging = false;
-    var prevMouse = { x: 0, y: 0 };
-    var autoRotate = true;
-    var targetRotY = 0;
-    var targetRotX = 0;
-
-    frameEl.addEventListener('mousedown', function(e) {
-      isDragging = true;
-      prevMouse = { x: e.clientX, y: e.clientY };
-    });
-
-    window.addEventListener('mouseup', function() { isDragging = false; });
-
-    frameEl.addEventListener('mousemove', function(e) {
-      if (isDragging) {
-        var dx = e.clientX - prevMouse.x;
-        var dy = e.clientY - prevMouse.y;
-        targetRotY += dx * 0.008;
-        targetRotX += dy * 0.008;
-        targetRotX = Math.max(-1.1, Math.min(1.1, targetRotX));
-        prevMouse = { x: e.clientX, y: e.clientY };
-      }
-    });
-
-    // Touch support for mobile
-    frameEl.addEventListener('touchstart', function(e) {
-      if (e.touches.length === 1) {
-        isDragging = true;
-        prevMouse = { x: e.touches[0].clientX, y: e.touches[0].clientY };
-      }
-    }, { passive: true });
-
-    window.addEventListener('touchend', function() { isDragging = false; });
-
-    frameEl.addEventListener('touchmove', function(e) {
-      if (isDragging && e.touches.length === 1) {
-        var dx = e.touches[0].clientX - prevMouse.x;
-        var dy = e.touches[0].clientY - prevMouse.y;
-        targetRotY += dx * 0.01;
-        targetRotX += dy * 0.01;
-        prevMouse = { x: e.touches[0].clientX, y: e.touches[0].clientY };
-      }
-    }, { passive: true });
-
-    // Controls
-    var toggleRotateBtn = document.getElementById('toggleRotateBtn');
-    if (toggleRotateBtn) {
-      toggleRotateBtn.addEventListener('click', function() {
-        autoRotate = !autoRotate;
-        toggleRotateBtn.textContent = autoRotate ? 'Pause Rotation' : 'Resume Rotation';
-      });
-    }
-
-    var resetViewBtn = document.getElementById('resetViewBtn');
-    if (resetViewBtn) {
-      resetViewBtn.addEventListener('click', function() {
-        targetRotX = 0;
-        targetRotY = 0;
-        cam.position.set(0, 3, 14);
-        cam.lookAt(0, 0, 0);
-        setHL(null);
-      });
-    }
-
-    // Resize
-    function onResize() {
-      if (!frameEl) return;
-      var nw = frameEl.clientWidth;
-      var nh = frameEl.clientHeight;
-      renderer.setSize(nw, nh, false);
-      cam.aspect = nw / nh;
-      cam.updateProjectionMatrix();
-    }
-    window.addEventListener('resize', onResize);
-
-    var clock = new THREE.Clock();
-
-    function renderLoop() {
-      requestAnimationFrame(renderLoop);
-      var t = clock.elapsedTime;
-
-      if (autoRotate && !isDragging) {
-        targetRotY += 0.0025;
-      }
-
-      g.rotation.y += (targetRotY - g.rotation.y) * 0.1;
-      g.rotation.x += (targetRotX - g.rotation.x) * 0.1;
-      hub.rotation.y = t * 0.4;
-
-      for (var k in items) {
-        var it = items[k];
-        var goal = !act ? 1 : (act[k] ? 1 : 0.15);
-        var sc2 = act && act[k] ? 1.4 : 1;
-        it.m.material.opacity += (goal - it.m.material.opacity) * 0.12;
-        it.l.material.opacity += (goal - it.l.material.opacity) * 0.12;
-        it.m.scale.setScalar(it.m.scale.x + (sc2 - it.m.scale.x) * 0.12);
-
-        if (it.kind === 'repo') {
-          var lm = repoLines[k].material;
-          var lg = !act ? 0.28 : (act[k] ? 0.95 : 0.04);
-          lm.opacity += (lg - lm.opacity) * 0.12;
-        }
-      }
-
-      for (var q = 0; q < E.length; q++) {
-        var e = E[q];
-        if (!act || act[e.r]) {
-          var f2 = (t * e.sp + e.o) % 1;
-          pp[q * 3] = e.a.x + (e.b.x - e.a.x) * f2;
-          pp[q * 3 + 1] = e.a.y + (e.b.y - e.a.y) * f2;
-          pp[q * 3 + 2] = e.a.z + (e.b.z - e.a.z) * f2;
-        } else {
-          pp[q * 3 + 1] = -10000;
-        }
-      }
-      pgm.attributes.position.needsUpdate = true;
-
-      renderer.render(scene, cam);
-    }
-    renderLoop();
-  })();
-  </script>
-
-  <!-- Interactive UI Logic (Role Switcher, Modals, 3D Tilt, Filters, Recruiter Form) -->
-  <script>
-    // ── 0. Scroll-Triggered Reveal Animations & Counters ──
-    (function(){
-      // Automatically add reveal to all project cards
-      document.querySelectorAll('.projects-grid .project-card').forEach(function(card, i){
-        card.classList.add('reveal');
-        card.style.transitionDelay = ((i % 3) * 0.1) + 's';
-      });
-
-      var revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
-      if ('IntersectionObserver' in window) {
-        var revealObserver = new IntersectionObserver(function(entries, observer){
-          entries.forEach(function(entry){
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        }, {
-          threshold: 0.12,
-          rootMargin: '0px 0px -40px 0px'
-        });
-
-        revealElements.forEach(function(el){
-          revealObserver.observe(el);
-        });
-
-        // Metric Counter Animation
-        var metricCards = document.querySelectorAll('.metric-card[data-counter]');
-        var counterObserver = new IntersectionObserver(function(entries, observer){
-          entries.forEach(function(entry){
-            if (entry.isIntersecting) {
-              var card = entry.target;
-              card.classList.add('counting');
-              var valEl = card.querySelector('.metric-val');
-              if (valEl) {
-                var target = parseInt(card.getAttribute('data-counter'), 10);
-                var suffix = card.getAttribute('data-suffix') || '';
-                animateValue(valEl, 0, target, suffix, 1400);
-              }
-              observer.unobserve(card);
-            }
-          });
-        }, { threshold: 0.3 });
-
-        metricCards.forEach(function(c){ counterObserver.observe(c); });
-      } else {
-        // Fallback for older browsers
-        revealElements.forEach(function(el){ el.classList.add('visible'); });
-      }
-
-      function animateValue(el, start, end, suffix, duration) {
-        var startTime = null;
-        function step(timestamp) {
-          if (!startTime) startTime = timestamp;
-          var progress = Math.min((timestamp - startTime) / duration, 1);
-          var ease = 1 - Math.pow(1 - progress, 3); // easeOutCubic
-          var current = Math.floor(ease * (end - start) + start);
-          el.textContent = current + suffix;
-          if (progress < 1) {
-            requestAnimationFrame(step);
-          } else {
-            el.textContent = end + suffix;
-          }
-        }
-        requestAnimationFrame(step);
-      }
-    })();
-
-    // ── 1. Dynamic Role Switcher ──
-    (function(){
-      var el = document.getElementById('roleTxt');
-      if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      var roles = [
-        'Java Developer | Full-Stack Developer',
-        'Spring Boot & REST API Builder',
-        'Android Developer · Kotlin & Gemini AI',
-        'Redis, Docker & Ansible Tinkerer',
-        'Zoho (ZSGS) Trained · Ready to Join'
-      ];
-      var idx = 0;
-      function nextRole() {
-        el.classList.add('fade-out');
-        setTimeout(function(){
-          idx = (idx + 1) % roles.length;
-          el.textContent = roles[idx];
-          el.classList.remove('fade-out');
-        }, 350);
-      }
-      setInterval(nextRole, 3600);
-    })();
-
-    // ── 2. Mouse Parallax Tilt on Portrait Card ──
-    (function(){
-      var card = document.getElementById('portraitCard');
-      if (!card || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      window.addEventListener('pointermove', function(e) {
-        if (window.scrollY > window.innerHeight) return;
-        var x = (e.clientX / window.innerWidth - 0.5) * 14;
-        var y = (e.clientY / window.innerHeight - 0.5) * -14;
-        card.style.transform = 'perspective(800px) rotateY(' + x + 'deg) rotateX(' + y + 'deg)';
-      });
-      card.addEventListener('mouseleave', function(){
-        card.style.transform = 'perspective(800px) rotateY(0deg) rotateX(0deg)';
-      });
-    })();
-
-    // ── 3. Scroll Progress & ScrollSpy ──
-    var scrollProgressBar = document.getElementById('scroll-progress');
-    var navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
-    var sections = document.querySelectorAll('section[id]');
-    var navbar = document.getElementById('navbar');
-
-    window.addEventListener('scroll', function(){
-      var scrollTop = window.scrollY || document.documentElement.scrollTop;
-      var docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-      var progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
-      if (scrollProgressBar) scrollProgressBar.style.width = progress + '%';
-
-      if (navbar) {
-        if (scrollTop > 40) navbar.classList.add('scrolled');
-        else navbar.classList.remove('scrolled');
-      }
-
-      // ScrollSpy
-      var current = '';
-      sections.forEach(function(sec){
-        var top = sec.offsetTop - 120;
-        if (scrollTop >= top) current = sec.getAttribute('id');
-      });
-      navLinks.forEach(function(link){
-        link.classList.remove('active');
-        if (link.getAttribute('href') === '#' + current) link.classList.add('active');
-      });
-    }, { passive: true });
-
-    // ── 4. Mobile Menu Toggle ──
-    var navToggle = document.getElementById('navToggle');
-    var navLinksUl = document.getElementById('navLinks');
-    if (navToggle && navLinksUl) {
-      navToggle.addEventListener('click', function(){
-        navLinksUl.classList.toggle('open');
-      });
-      navLinksUl.querySelectorAll('a').forEach(function(a){
-        a.addEventListener('click', function(){
-          navLinksUl.classList.remove('open');
-        });
-      });
-    }
-
-    // ── 5. Project Filtering ──
-    var filterBtns = document.querySelectorAll('.filter-btn');
-    var projectCards = document.querySelectorAll('.project-card');
-
-    filterBtns.forEach(function(btn){
-      btn.addEventListener('click', function(){
-        filterBtns.forEach(function(b){ b.classList.remove('active'); });
-        btn.classList.add('active');
-        var filter = btn.getAttribute('data-filter');
-
-        projectCards.forEach(function(card){
-          var cat = card.getAttribute('data-cat');
-          if (filter === 'all' || cat === filter) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
-        });
-      });
-    });
-
-    // ── 6. Modals & Credentials Helper ──
-    function openCredsModal() {
-      document.getElementById('credsModal').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-    function closeCredsModal() {
-      document.getElementById('credsModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    function openWorkshopModal() {
-      document.getElementById('workshopModal').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-    function closeWorkshopModal() {
-      document.getElementById('workshopModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    function openCertModal() {
-      document.getElementById('certModal').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-    function closeCertModal() {
-      document.getElementById('certModal').classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    document.addEventListener('keydown', function(e){
-      if (e.key === 'Escape') {
-        closeCredsModal();
-        closeWorkshopModal();
-        closeCertModal();
-      }
-    });
-
-    // ── 7. Clipboard Toast ──
-    var toast = document.getElementById('toast');
-    function showToast(msg) {
-      if (!toast) return;
-      toast.textContent = msg;
-      toast.classList.add('show');
-      setTimeout(function(){ toast.classList.remove('show'); }, 2400);
-    }
-
-    function copyEmail() {
-      navigator.clipboard.writeText('vgokulraj360@gmail.com').then(function(){
-        showToast('Email vgokulraj360@gmail.com copied!');
-      });
-    }
-
-    function copyCreds(user, pass) {
-      navigator.clipboard.writeText('Username: ' + user + '\nPassword: ' + pass).then(function(){
-        showToast('Copied: ' + user + ' / ' + pass);
-      });
-    }
-
-    // ── 8. Recruiter Inquiry Mail Generator ──
-    function sendInquiryMail() {
-      var topicEl = document.getElementById('inqTopic');
-      var companyEl = document.getElementById('inqCompany');
-      var noteEl = document.getElementById('inqNote');
-
-      var topic = topicEl ? topicEl.value : 'interview';
-      var company = (companyEl && companyEl.value.trim()) ? companyEl.value.trim() : 'our team';
-      var note = noteEl ? noteEl.value.trim() : '';
-
-      var subject = '';
-      var body = '';
-
-      if (topic === 'interview') {
-        subject = 'Interview Invitation for Gokulraj V (Java Full Stack Developer)';
-        body = 'Hi Gokulraj,\n\nWe came across your portfolio and technical projects, and we would like to invite you for an interview at ' + company + '.\n\n' + (note ? note + '\n\n' : '') + 'Please let us know your availability.\n\nBest regards,';
-      } else if (topic === 'java_role') {
-        subject = 'Java Backend Developer Opportunity at ' + company;
-        body = 'Hi Gokulraj,\n\nWe have an open Java Backend role at ' + company + ' and were impressed by your work with Spring Boot, Redis, and Zoho (ZSGS) training.\n\n' + (note ? note + '\n\n' : '') + 'Looking forward to hearing from you.';
-      } else if (topic === 'fullstack_role') {
-        subject = 'Full Stack Developer Opportunity at ' + company;
-        body = 'Hi Gokulraj,\n\nWe are looking for a Full Stack Developer at ' + company + ' with hands-on Java, Spring Boot, and modern frontend skills.\n\n' + (note ? note + '\n\n' : '') + 'Best regards,';
-      } else {
-        subject = 'Project Inquiry for Gokulraj V';
-        body = 'Hi Gokulraj,\n\nI saw your client delivery on Saravana Engineering and would like to discuss a web project.\n\n' + (note ? note + '\n\n' : '');
-      }
-
-      var mailtoUrl = 'mailto:vgokulraj360@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-      window.location.href = mailtoUrl;
-    }
-  </script>
+  <div id="toast" role="status"></div>
 </body>
 </html>
