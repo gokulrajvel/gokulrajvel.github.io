@@ -8,7 +8,7 @@
 
 ## 👨‍💻 About Me
 
-- **Role:** Java Backend & Full Stack Developer
+- **Role:** Java Full Stack Developer · Android Developer (Kotlin)
 - **Certifications:** **Oracle Java Foundations: Training and Assessment** (Oracle University)
 - **Experience:** Ex-Zoho Trainee (Zoho Schools of Graduate Studies / ZSGS) · Freelance Web Developer
 - **Education:** B.E. in Computer Science & Engineering (2025) · Sri Shakthi Institute of Engineering and Technology
@@ -46,6 +46,7 @@
 | [**GMart Decoupled**](https://github.com/gokulrajvel/Gmart_Java_Fullstack) | Java, Spring Boot, MySQL, Docker, Vite JS | **[Live Web App](https://gmart-inventory.onrender.com/index.html)**: Enterprise decoupled inventory & billing system with REST API, Nginx SPA frontend, and multi-role RBAC. *(Demo logins below)* |
 | [**Redis Cluster Lifecycle**](https://github.com/gokulrajvel/Redis-Cluster-Lifecycle) | Python, Ansible, Redis, Docker, Podman, Bash | CLI orchestration tool (`redis-tool`) & playbooks for automated provisioning, seeding, scaling, and zero-downtime rolling upgrades. |
 | [**Saravana Engineering**](https://github.com/gokulrajvel/Saravana-Engineering) | HTML5, CSS3, JavaScript, Responsive UI | **[Live Website](https://saravana-engineering.netlify.app/)**: **Freelance Client Project:** Commercial website and machinery service catalog built for Saravana Engineering industrial fabrication. |
+| [**Yosan**](https://github.com/yosanfinance-sudo/Yosan__dev) | Kotlin, Jetpack Compose, Room DB, Node.js, Express, SQLite, Docker | Team project, ongoing: Android personal finance app for expenses, bank statements and loans, with offline storage and a Node.js backend. |
 | [**Finance OS**](https://github.com/gokulrajvel/finance-os) | Kotlin, Android Studio, Gemini API, Room DB | Native Android financial dashboard with AI bank statement parser, automated categorization, and debt payoff tracker. |
 | [**GMart Inventory Mobile**](https://github.com/gokulrajvel/MobileApp) | Kotlin, Android, Barcode Scanner, Room DB, Gemini API | Mobile inventory companion with camera barcode scanning, real-time stock alerts, and local Room caching. |
 | [**SIET Placement Management**](https://github.com/gokulrajvel/SIET_Placement_Management) | Java, MySQL, JDBC, MVP Pattern, DTOs | Dual-portal campus placement management application for students and faculty coordinators. |
